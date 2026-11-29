@@ -8950,7 +8950,9 @@
   "ramayana-3-56": "https://www.valmikiramayan.net/utf8/aranya/sarga56/aranya_56_frame.htm: page title names no kanda and sarga ('One moment, please...')",
   "ramayana-2-113": "https://www.valmikiramayan.net/utf8/ayodhya/sarga113/ayodhya_113_frame.htm returned HTTP 500",
   "ramayana-4-60": "https://www.valmikiramayan.net/utf8/kish/sarga60/kishkindha_60_frame.htm: page title names no kanda and sarga ('One moment, please...')",
-  "ramayana-6-112": "https://www.valmikiramayan.net/utf8/yuddha/sarga112/yuddha_112_frame.htm: page title names no kanda and sarga ('One moment, please...')"
+  "ramayana-6-112": "https://www.valmikiramayan.net/utf8/yuddha/sarga112/yuddha_112_frame.htm: page title names no kanda and sarga ('One moment, please...')",
+  "ramayana-4-20": "https://www.valmikiramayan.net/utf8/kish/sarga20/kishkindha_20_frame.htm returned HTTP 500",
+  "ramayana-2-54": "https://www.valmikiramayan.net/utf8/ayodhya/sarga54/ayodhya_54_frame.htm returned HTTP 500"
  },
  "pending": null,
  "ready": null,
@@ -9057,7 +9059,9 @@
   "ramayana-3-56": 1,
   "ramayana-2-113": 1,
   "ramayana-4-60": 1,
-  "ramayana-6-112": 1
+  "ramayana-6-112": 1,
+  "ramayana-4-20": 1,
+  "ramayana-2-54": 1
  },
  "blocked_pictures": [
   "cleveland:170831",
