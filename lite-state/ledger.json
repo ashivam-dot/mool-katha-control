@@ -10443,7 +10443,210 @@
   "ramayana-6-56": "https://www.valmikiramayan.net/utf8/yuddha/sarga56/yuddha_56_frame.htm: page title names no kanda and sarga ('One moment, please...')",
   "ramayana-2-39": "narration rejected: lite-20261207-0023: best of 3 Gemini takes has insufficient script coverage (0% below 75%); narration rejected before render"
  },
- "pending": null,
+ "pending": {
+  "id": "lite-20261207-0302",
+  "topic_key": "ramayana-4-29",
+  "script": {
+   "usable": true,
+   "title": "सुग्रीव ने वानरों को सीधे मृत्युदंड की चेतावनी क्यों दी? | रामायण",
+   "hook_text": "सुग्रीव का मृत्युदंड!",
+   "beats": [
+    {
+     "text": "सुग्रीव ने पंद्रह दिन की मोहलत के बाद सीधे मृत्युदंड क्यों सुनाया?",
+     "evidence": "",
+     "scene": "Close-up of Sugriva, the monkey king, with a fiercely resolute expression, his golden eyes wide with kingly authority, sitting upon an ornate golden seat, Kishkindha palace chambers in the background in warm interior light.",
+     "close": "",
+     "visual_query": "Sugriva Kishkindha court",
+     "emphasis": "मृत्युदंड"
+    },
+    {
+     "text": "वर्षा बीत चुकी थी और आकाश में बादल छँटकर चाँदनी खिल उठी थी।",
+     "evidence": "On observing clear sky on which back-clouds and electric charges have disappeared... and delightful moonshine is coated",
+     "scene": "Wide shot of Kishkindha mountain slopes at night under a pristine, deep indigo sky, bathed in soft silver moonlight, sarasa cranes flying gracefully across the clear horizon.",
+     "close": "Close-up of the radiant full moon peeking through disappearing wisps of silver cloud, casting a cool shimmer over dark rocky crags.",
+     "visual_query": "Kishkindha night autumn sky",
+     "emphasis": "चाँदनी"
+    },
+    {
+     "text": "पर राज्य और तारा को पाकर राजा सुग्रीव दिन रात विलास में खोए रहे।",
+     "evidence": "who regained his choicest wife, and gained highly covetable Lady Tara, thus, who is always indulged in females, merrymaking day in and day out",
+     "scene": "Medium shot inside the opulent Kishkindha palace, Sugriva lounging on soft cushions draped in silk, smiling softly in pleasure, surrounded by female attendants and queen Tara, illuminated by glowing oil lamps.",
+     "close": "Close-up of Sugriva's relaxed, careless face as he accepts a golden goblet, completely unconcerned with outer worldly duties.",
+     "visual_query": "Sugriva palace Kishkindha",
+     "emphasis": "विलास"
+    },
+    {
+     "text": "सारा राज-काज मंत्रियों पर छोड़कर वे मित्र का कार्य भूल चुके थे।",
+     "evidence": "besides, he who reposed the activity of kingdom in his ministers, yet, who does not make eyes at those ministers",
+     "scene": "Wide shot of Kishkindha council hall where monkey ministers gather around parchment scrolls looking concerned, while the empty throne sits unattended under grand carved pillars in dim palace light.",
+     "close": "Close-up of the vacant royal throne with a discarded golden garland lying upon the ornate armrest, symbolising neglected duty.",
+     "visual_query": "Kishkindha royal assembly",
+     "emphasis": "मंत्रियों"
+    },
+    {
+     "text": "तब हनुमान उनके पास पहुँचे और मीठे वचनों से उन्हें चेताया।",
+     "evidence": "that golden-tongued Hanuma, the son of Air-god, spoke sweet words that are reasonable, heart-pleasing, beneficial",
+     "scene": "Medium shot of Hanuman standing before Sugriva with palms gently folded, his face calm, affectionate, and deeply serious, glowing under the golden palace torches.",
+     "close": "Close-up of Hanuman's earnest, wise face, his lips parted as he speaks measured, dignified words of counsel.",
+     "visual_query": "Hanuman counseling Sugriva",
+     "emphasis": "हनुमान"
+    },
+    {
+     "text": "हनुमान बोले, 'जिस राम ने अपना वचन निभाया, उनकी सीता की खोज में अब देर हो रही है।'",
+     "evidence": "He fulfilled an exceptional cherish of yours without much doubting for the forfeiture of his own life, hence we search for his wife Vaidehi",
+     "scene": "Medium shot showing Hanuman gesturing respectfully toward the outer hills, while Sugriva looks on, his expression shifting from comfort to startled recognition.",
+     "close": "Close-up of Sugriva's face, his eyes widening slightly as the memory of Rama and his solemn pledge strikes his conscience.",
+     "visual_query": "Hanuman speaking Sugriva",
+     "emphasis": "सीता"
+    },
+    {
+     "text": "'राम अपने बाणों से तीनों लोकों को जीत सकते हैं, पर आपके वचन का सम्मान कर रहे हैं।'",
+     "evidence": "If need be Rama of Dasharatha is really capable of keeping gods, demons and great-vipers under his control with his arrows, but he is anticipating fulfilment of your promise.",
+     "scene": "Medium shot of Rama standing tall on Mount Prasravana in exile garb, holding his mighty bow with serene dignity, bathed in soft dawn light.",
+     "close": "Close-up of Rama's steady hands gripping the bowstring and a single golden arrow, calm yet embodying immense power.",
+     "visual_query": "Rama holding bow",
+     "emphasis": "बाणों"
+    },
+    {
+     "text": "'यदि उन्होंने याद दिलाया, तो समय निकल जाएगा।' यह सुनते ही सुग्रीव सचेत हो गए।",
+     "evidence": "As long as Rama is not going to prod us for action deem that there is no time lapse, but the minute he does deem it as lapsed.",
+     "scene": "Medium shot of Sugriva abruptly rising from his seat, his gaze filled with sudden realization and urgency, while Hanuman stands beside him attentively.",
+     "close": "Close-up of Sugriva's clenched fists and focused eyes, all traces of complacency vanishing instantly.",
+     "visual_query": "Sugriva rising throne",
+     "emphasis": "सचेत"
+    },
+    {
+     "text": "सुग्रीव ने तुरंत सेनापति नील को चारों दिशाओं से वानर सेना बुलाने का आदेश दिया।",
+     "evidence": "directed Nila, one of the commanders of vanara army... to foregather all of the monkey-forces available in all the directions.",
+     "scene": "Medium shot in the royal chamber, Sugriva issuing urgent orders to Commander Nila, who bows in deference with hands folded, dressed for battle.",
+     "close": "Close-up of Commander Nila's determined face as he receives the royal directive, his eyes firm and ready for action.",
+     "visual_query": "Sugriva ordering Nila",
+     "emphasis": "नील"
+    },
+    {
+     "text": "सुग्रीव ने कहा, 'जो वानर पंद्रह रात के बाद आएगा, उसे बिना विचार किए सीधे मृत्युदंड दिया जाएगा।'",
+     "evidence": "the monkey who arrives here after fifteen nights, to him termination of life is the punishment, there is no business for further adjudication.",
+     "scene": "Wide shot of the palace terrace where Sugriva proclaims the royal decree, pointing outward with authority, while monkey messengers scatter swiftly into the night.",
+     "close": "Close-up of Sugriva's stern, uncompromising profile as he pronounces the ultimate decree, silhouetted against torchlight.",
+     "visual_query": "Sugriva royal decree",
+     "emphasis": "मृत्युदंड"
+    },
+    {
+     "text": "यह कठोर निर्णय दिखाता है कि सुग्रीव मित्र के ऋण को लेकर कितने सजग हो चुके थे।",
+     "evidence": "On hearing the words of Hanuma that are validly demonstrated on time, Sugreeva whose soldiery is substantial, took a noble decision.",
+     "scene": "Medium shot of Sugriva looking out into the starry horizon with solemn resolve, ready to repay his debt to Rama, moonlight gleaming on his crown.",
+     "close": "Close-up of Sugriva's reverent eyes gazing outward, steady and committed to duty.",
+     "visual_query": "Sugriva Kishkindha night",
+     "emphasis": "सजग"
+    }
+   ],
+   "description": "वाल्मीकि रामायण के किष्किन्धाकाण्ड में जब वर्षा ऋतु बीती, तब हनुमान जी ने राजा सुग्रीव को उनके कर्तव्य की याद दिलाई। हनुमान जी के वचन सुनते ही सुग्रीव ने सेनापति नील को तुरंत वानर सेना एकत्र करने का आदेश दिया।",
+   "hashtags": [
+    "#ramayan",
+    "#valmiki",
+    "#hanuman",
+    "#sugriv"
+   ],
+   "keywords": [
+    "वाल्मीकि रामायण",
+    "हनुमान",
+    "सुग्रीव",
+    "नील",
+    "किष्किन्धा",
+    "Valmiki Ramayana",
+    "Hanuman Sugriva"
+   ],
+   "shloka_verse": "4-29-32",
+   "key_quote": "And, the monkey who arrives here after fifteen nights, to him termination of life is the punishment, there is no business for further adjudication.",
+   "names": [
+    "सुग्रीव",
+    "तारा",
+    "हनुमान",
+    "राम",
+    "सीता",
+    "नील",
+    "किष्किन्धा"
+   ]
+  },
+  "review": {
+   "ok": true,
+   "issues": [],
+   "result": {
+    "items": [
+     {
+      "beat": 1,
+      "factual": false,
+      "supported": true,
+      "note": "Introductory question."
+     },
+     {
+      "beat": 2,
+      "factual": true,
+      "supported": true,
+      "note": "Matches 4-29-1."
+     },
+     {
+      "beat": 3,
+      "factual": true,
+      "supported": true,
+      "note": "Matches 4-29-4."
+     },
+     {
+      "beat": 4,
+      "factual": true,
+      "supported": true,
+      "note": "Matches 4-29-5."
+     },
+     {
+      "beat": 5,
+      "factual": true,
+      "supported": true,
+      "note": "Matches 4-29-7."
+     },
+     {
+      "beat": 6,
+      "factual": true,
+      "supported": true,
+      "note": "Matches 4-29-15 and 4-29-23."
+     },
+     {
+      "beat": 7,
+      "factual": true,
+      "supported": true,
+      "note": "Matches 4-29-22."
+     },
+     {
+      "beat": 8,
+      "factual": true,
+      "supported": true,
+      "note": "Matches 4-29-19 and 4-29-28."
+     },
+     {
+      "beat": 9,
+      "factual": true,
+      "supported": true,
+      "note": "Matches 4-29-29."
+     },
+     {
+      "beat": 10,
+      "factual": true,
+      "supported": true,
+      "note": "Matches 4-29-32."
+     },
+     {
+      "beat": 11,
+      "factual": false,
+      "supported": true,
+      "note": "Concluding reflection."
+     }
+    ],
+    "respectful": true,
+    "title_reveals_answer": false,
+    "summary": "Hanuman reminds a distracted Sugreeva of his promise to Rama, leading Sugreeva to order the gathering of the monkey army within fifteen nights under threat of death."
+   }
+  },
+  "gate_attempts": 0
+ },
  "ready": null,
  "strikes": {
   "ramayana-1-67": 1,
@@ -10571,7 +10774,8 @@
   "ramayana-3-72": 1,
   "ramayana-1-12": 1,
   "ramayana-6-56": 1,
-  "ramayana-2-39": 1
+  "ramayana-2-39": 1,
+  "ramayana-3-16": 1
  },
  "blocked_pictures": [
   "cleveland:170831",
