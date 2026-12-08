@@ -11324,7 +11324,209 @@
   "ramayana-2-39": "narration rejected: lite-20261207-0023: best of 3 Gemini takes has insufficient script coverage (0% below 75%); narration rejected before render",
   "ramayana-5-55": "narration rejected: lite-20261208-0829: best of 3 Gemini takes has insufficient script coverage (0% below 75%); narration rejected before render"
  },
- "pending": null,
+ "pending": {
+  "id": "lite-20261209-0115",
+  "topic_key": "ramayana-3-64",
+  "script": {
+   "usable": true,
+   "title": "जब गोदावरी चुप रही, तब राम को सीता की दिशा किसने दिखाई? | रामायण 😢",
+   "hook_text": "गोदावरी मौन, दिशा किसने बताई?",
+   "beats": [
+    {
+     "text": "रावण के डर से गोदावरी चुप रही, राम को दिशा किसने दिखाई?",
+     "evidence": "",
+     "scene": "Close-up of Rama with grief-stricken eyes looking down at the tranquil waters of River Godavari. Sunlight glints on the riverbank trees under a bright morning sky, as Rama stands overwhelmed by deep sorrow.",
+     "close": "",
+     "visual_query": "Rama searching for Sita Godavari",
+     "emphasis": "गोदावरी"
+    },
+    {
+     "text": "सीता को न पाकर दुखी श्री राम स्वयं गोदावरी नदी के तट पर पहुँचे।",
+     "evidence": "Rama who is already stupefied by anguish is now despaired on listening Lakshmana's words and he personally went straight to River Godavari",
+     "scene": "Wide shot of Rama walking along the green shore of River Godavari, looking around desperately among wild bushes and tall trees under midday sun.",
+     "close": "Close-up of Rama's trembling hands reaching out toward the river as he calls out in anguish.",
+     "visual_query": "Rama searching Godavari river",
+     "emphasis": ""
+    },
+    {
+     "text": "उन्होंने पुकारा, \"सीता, तुम कहाँ हो?\" पर रावण के भय से गोदावरी चुप रही।",
+     "evidence": "She that River Godavari has not informed Rama about Vaidehi just out of fear on recalling the mien and manoeuvres of malefic-minded Ravana",
+     "scene": "Medium shot of Rama standing near the river edge with open arms, calling out anxiously, while the water flows smoothly without any response.",
+     "close": "Close-up of the calm surface of River Godavari showing a faint ripple as Rama calls Sita's name.",
+     "visual_query": "Rama calling Sita riverbank",
+     "emphasis": "गोदावरी"
+    },
+    {
+     "text": "तभी वहाँ खड़े बड़े-बड़े पशु बार-बार श्री राम की ओर देखने लगे।",
+     "evidence": "Now all these burly animals are repeatedly looking at me as though to speak to me, oh, brave Lakshmana",
+     "scene": "Wide shot of a herd of large wild deer and forest animals standing in a sunlit clearing, all turning their heads to stare intently at Rama.",
+     "close": "Close-up of a large wild deer staring directly ahead with wide, expressive, knowing eyes.",
+     "visual_query": "Rama deer forest Ramayana",
+     "emphasis": "पशु"
+    },
+    {
+     "text": "आँसुओं से रुँधे गले से राम ने उनसे पूछा, \"सीता कहाँ है?\"",
+     "evidence": "tigerly-man Raghava has indeed asked them at once with a voice stifled with tears, \"where is Seetha?\"",
+     "scene": "Medium shot of Rama stepping closer to the forest animals, his face showing intense sorrow with tearful eyes, gesturing gently toward them.",
+     "close": "Close-up of Rama's face with tear-filled eyes as he speaks softly to the wild animals.",
+     "visual_query": "Rama asking animals Sita",
+     "emphasis": "आँसुओं"
+    },
+    {
+     "text": "पूछते ही वे पशु अचानक उठे और दक्षिण दिशा की ओर थूथन उठाकर देखने लगे।",
+     "evidence": "those animals rose to their feet in a trice and facing themselves southward showed skyward with their snouts.",
+     "scene": "Wide shot of the herd of deer suddenly standing up in unison, pointing their snouts upward and southward against the blue sky.",
+     "close": "Close-up of a deer's snout and eyes tilted upward facing the southern sky.",
+     "visual_query": "Forest deer pointing south Ramayana",
+     "emphasis": "दक्षिण"
+    },
+    {
+     "text": "वे दक्षिण की ओर दौड़ते, रुककर राम को देखते और फिर चिल्लाते हुए भागते।",
+     "evidence": "And while running in the direction in which Maithili is taken away they are stopping to look back at that lord of people, Rama.",
+     "scene": "Wide shot of the animals bounding southward along a forest trail, occasionally stopping to glance back at Rama while making loud calls.",
+     "close": "Close-up of an animal's hooves kicking up dust on the earthen path as it runs southward.",
+     "visual_query": "Animals leading Rama forest",
+     "emphasis": ""
+    },
+    {
+     "text": "लक्ष्मण ने पशुओं के इस शारीरिक संकेत और भाषा को तुरंत समझ लिया।",
+     "evidence": "On noticing the lingua franca and even the lingua persona of those animals, that imaginative Lakshmana spoke to his elder brother",
+     "scene": "Medium shot of Lakshmana pointing toward the running animals and speaking eagerly to Rama with an alert, perceptive expression.",
+     "close": "Close-up of Lakshmana's sharp, intelligent eyes watching the movement of the forest creatures.",
+     "visual_query": "Lakshmana telling Rama path",
+     "emphasis": "लक्ष्मण"
+    },
+    {
+     "text": "उसी रास्ते पर राम को सीता के वे फूल मिले, जो हवा और सूर्य से सुरक्षित ज़मीन पर गिरे थे।",
+     "evidence": "I recognise these flowers... In forest I gave them to Vaidehi... sun, air, and earth are really proffering a helping hand to me.",
+     "scene": "Medium shot of Rama kneeling down on the forest soil, picking up fresh, unwithered flowers scattered on the path with deep emotion.",
+     "close": "Close-up of Rama's hand holding delicate, colorful flowers lying intact on the brown earth.",
+     "visual_query": "Rama picking flowers Sita",
+     "emphasis": "फूल"
+    },
+    {
+     "text": "आगे टूटे धनुष और रथ को देखकर राम का क्रोध प्रलयंकर रुद्र के समान भड़क उठा।",
+     "evidence": "When the disposition of that venturesome and infuriated Rama has become in that way holocaustic, it is like that of Rudra, the All-Inflamer god",
+     "scene": "Wide shot of broken pieces of a golden chariot and shattered bow lying on the ground, with Rama standing tall, glowing with fierce wrath.",
+     "close": "Close-up of Rama's furious face with reddened eyes gripping his bow tightly, looking like a cosmic fire.",
+     "visual_query": "Rama angry bow Ramayana",
+     "emphasis": "रुद्र"
+    },
+    {
+     "text": "पशुओं के इसी इशारे ने रहस्य खोला कि गोदावरी के मौन रहने पर राम को दिशा किसने दिखाई।",
+     "evidence": "those animals rose to their feet in a trice and facing themselves southward showed skyward with their snouts.",
+     "scene": "Medium shot of Rama and Lakshmana looking southward down the forest path illuminated by bright sunlight, resolved and focused.",
+     "close": "Close-up of a wild deer looking back one last time at Rama before disappearing into the green forest.",
+     "visual_query": "Rama Lakshmana south path",
+     "emphasis": "इशारे"
+    }
+   ],
+   "description": "वाल्मीकि रामायण · अरण्यकाण्ड · सर्ग 64.\nजब सीता का पता पूछने पर गोदावरी नदी रावण के भय से चुप रही, तब वनों के पशुओं ने अपने अनोखे शारीरिक संकेतों और आवाज़ों से श्री राम को दक्षिण दिशा का रास्ता दिखाया।",
+   "hashtags": [
+    "#ramayan",
+    "#valmikiramayan",
+    "#moolkatha",
+    "#shriram",
+    "#sita"
+   ],
+   "keywords": [
+    "Ramayana",
+    "Valmiki Ramayana",
+    "Rama searching Sita",
+    "Godavari river Ramayana",
+    "Aranya Kanda",
+    "Mool Katha",
+    "Sanatan Dharma"
+   ],
+   "shloka_verse": "3-64-17",
+   "key_quote": "When that best king has asked, those animals rose to their feet in a trice and facing themselves southward showed skyward with their snouts.",
+   "names": [
+    "राम",
+    "सीता",
+    "गोदावरी",
+    "लक्ष्मण",
+    "रावण"
+   ]
+  },
+  "review": {
+   "ok": true,
+   "issues": [],
+   "result": {
+    "items": [
+     {
+      "beat": 1,
+      "factual": true,
+      "supported": true,
+      "note": "Godavari remaining silent out of fear of Ravana is directly supported by verse 3-64-9."
+     },
+     {
+      "beat": 2,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-64-5 where Rama personally goes to Godavari in grief."
+     },
+     {
+      "beat": 3,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 3-64-6 and 3-64-9 where Rama calls out and Godavari stays silent."
+     },
+     {
+      "beat": 4,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-64-15 where large animals look repeatedly at Rama."
+     },
+     {
+      "beat": 5,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-64-16 where Rama asks them with a tear-stifled voice."
+     },
+     {
+      "beat": 6,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-64-17 where the animals rise and point their snouts skyward towards the south."
+     },
+     {
+      "beat": 7,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 3-64-18 and 19 where the animals run south, pause, look back, and call out."
+     },
+     {
+      "beat": 8,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 3-64-20 and 21 where Lakshmana interprets their body language."
+     },
+     {
+      "beat": 9,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 3-64-24 to 27 where Rama finds Sita's flowers preserved by sun, air, and earth."
+     },
+     {
+      "beat": 10,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 3-64-37 to 73 where Rama spots the broken bow/chariot and his rage resembles Rudra's."
+     },
+     {
+      "beat": 11,
+      "factual": false,
+      "supported": true,
+      "note": "Concluding restatement summarizing the narrative resolution."
+     }
+    ],
+    "respectful": true,
+    "title_reveals_answer": false,
+    "summary": "All beats faithfully reflect the events described in Valmiki Ramayana Aranya Kanda Sarga 64. The tone is reverent, and the title poses an engaging question without revealing the answer."
+   }
+  },
+  "gate_attempts": 1
+ },
  "ready": null,
  "strikes": {
   "ramayana-1-67": 1,
@@ -11473,19 +11675,6 @@
    "topic_key": "ramayana-5-1",
    "due_at": "2026-10-06T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1335.92,
-     "views": 498,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 5,
-     "instagram_reactions": 30,
-     "instagram_comments": 1,
-     "instagram_views": 493,
-     "instagram_shares": 2,
-     "instagram_saves": 5,
-     "instagram_reach": 384
-    },
     {
      "age_h": 1350.02,
      "views": 498,
@@ -11680,27 +11869,27 @@
      "instagram_shares": 2,
      "instagram_saves": 5,
      "instagram_reach": 384
+    },
+    {
+     "age_h": 1520.73,
+     "views": 498,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 5,
+     "instagram_reactions": 30,
+     "instagram_comments": 1,
+     "instagram_views": 493,
+     "instagram_shares": 2,
+     "instagram_saves": 5,
+     "instagram_reach": 384
     }
    ],
-   "views_at_48h": 94.39733543665928
+   "views_at_48h": 93.90308496574255
   },
   "lite-20261006-1323": {
    "topic_key": "mahabharata-1-1",
    "due_at": "2026-10-06T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1331.67,
-     "views": 1969,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 6,
-     "instagram_reactions": 67,
-     "instagram_comments": 0,
-     "instagram_views": 1963,
-     "instagram_shares": 2,
-     "instagram_saves": 12,
-     "instagram_reach": 1510
-    },
     {
      "age_h": 1345.77,
      "views": 1969,
@@ -11895,27 +12084,27 @@
      "instagram_shares": 2,
      "instagram_saves": 12,
      "instagram_reach": 1510
+    },
+    {
+     "age_h": 1516.48,
+     "views": 1969,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 6,
+     "instagram_reactions": 67,
+     "instagram_comments": 0,
+     "instagram_views": 1963,
+     "instagram_shares": 2,
+     "instagram_saves": 12,
+     "instagram_reach": 1510
     }
    ],
-   "views_at_48h": 373.82472871310597
+   "views_at_48h": 371.86124025749245
   },
   "lite-20261007-1324": {
    "topic_key": "ramayana-1-67",
    "due_at": "2026-10-07T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1311.92,
-     "views": 42690,
-     "youtube_reactions": 2,
-     "youtube_comments": 0,
-     "youtube_views": 36,
-     "instagram_reactions": 2617,
-     "instagram_comments": 6,
-     "instagram_views": 42654,
-     "instagram_shares": 234,
-     "instagram_saves": 305,
-     "instagram_reach": 31388
-    },
     {
      "age_h": 1326.02,
      "views": 42690,
@@ -12110,21 +12299,27 @@
      "instagram_shares": 234,
      "instagram_saves": 305,
      "instagram_reach": 31388
+    },
+    {
+     "age_h": 1496.73,
+     "views": 42690,
+     "youtube_reactions": 2,
+     "youtube_comments": 0,
+     "youtube_views": 36,
+     "instagram_reactions": 2617,
+     "instagram_comments": 6,
+     "instagram_views": 42654,
+     "instagram_shares": 234,
+     "instagram_saves": 305,
+     "instagram_reach": 31388
     }
    ],
-   "views_at_48h": 8165.693922080311
+   "views_at_48h": 8122.163661293491
   },
   "lite-20261007-1629": {
    "topic_key": "gita-6-25",
    "due_at": "2026-10-07T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1307.67,
-     "views": 0,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 0
-    },
     {
      "age_h": 1321.77,
      "views": 0,
@@ -12229,6 +12424,13 @@
      "youtube_reactions": 0,
      "youtube_comments": 0,
      "youtube_views": 0
+    },
+    {
+     "age_h": 1492.48,
+     "views": 0,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 0
     }
    ],
    "views_at_48h": 0.0
@@ -12237,13 +12439,6 @@
    "topic_key": "gita-6-25",
    "due_at": "2026-10-07T23:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1305.92,
-     "views": 0,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 0
-    },
     {
      "age_h": 1320.02,
      "views": 0,
@@ -12348,6 +12543,13 @@
      "youtube_reactions": 0,
      "youtube_comments": 0,
      "youtube_views": 0
+    },
+    {
+     "age_h": 1490.73,
+     "views": 0,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 0
     }
    ],
    "views_at_48h": 0.0
@@ -12356,13 +12558,6 @@
    "topic_key": "gita-6-25",
    "due_at": "2026-10-08T12:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1292.92,
-     "views": 0,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 0
-    },
     {
      "age_h": 1307.02,
      "views": 0,
@@ -12467,6 +12662,13 @@
      "youtube_reactions": 0,
      "youtube_comments": 0,
      "youtube_views": 0
+    },
+    {
+     "age_h": 1477.73,
+     "views": 0,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 0
     }
    ],
    "views_at_48h": 0.0
@@ -12475,19 +12677,6 @@
    "topic_key": "ramayana-1-45",
    "due_at": "2026-10-08T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1287.92,
-     "views": 11979,
-     "youtube_reactions": 1,
-     "youtube_comments": 0,
-     "youtube_views": 39,
-     "instagram_reactions": 593,
-     "instagram_comments": 4,
-     "instagram_views": 11940,
-     "instagram_shares": 322,
-     "instagram_saves": 149,
-     "instagram_reach": 8082
-    },
     {
      "age_h": 1302.02,
      "views": 11979,
@@ -12682,27 +12871,27 @@
      "instagram_shares": 322,
      "instagram_saves": 149,
      "instagram_reach": 8082
+    },
+    {
+     "age_h": 1472.73,
+     "views": 11979,
+     "youtube_reactions": 1,
+     "youtube_comments": 0,
+     "youtube_views": 39,
+     "instagram_reactions": 593,
+     "instagram_comments": 4,
+     "instagram_views": 11940,
+     "instagram_shares": 322,
+     "instagram_saves": 149,
+     "instagram_reach": 8082
     }
    ],
-   "views_at_48h": 2312.579864333565
+   "views_at_48h": 2300.0239372623596
   },
   "lite-20261008-1324": {
    "topic_key": "mahabharata-1-19",
    "due_at": "2026-10-08T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1283.67,
-     "views": 3843,
-     "youtube_reactions": 2,
-     "youtube_comments": 0,
-     "youtube_views": 11,
-     "instagram_reactions": 88,
-     "instagram_comments": 1,
-     "instagram_views": 3832,
-     "instagram_shares": 8,
-     "instagram_saves": 18,
-     "instagram_reach": 3071
-    },
     {
      "age_h": 1297.77,
      "views": 3843,
@@ -12897,27 +13086,27 @@
      "instagram_shares": 8,
      "instagram_saves": 18,
      "instagram_reach": 3071
+    },
+    {
+     "age_h": 1468.48,
+     "views": 3843,
+     "youtube_reactions": 2,
+     "youtube_comments": 0,
+     "youtube_views": 11,
+     "instagram_reactions": 88,
+     "instagram_comments": 1,
+     "instagram_views": 3832,
+     "instagram_shares": 8,
+     "instagram_saves": 18,
+     "instagram_reach": 3071
     }
    ],
-   "views_at_48h": 743.1291671876489
+   "views_at_48h": 739.0811704029593
   },
   "lite-20261009-1324": {
    "topic_key": "ramayana-2-63",
    "due_at": "2026-10-09T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1263.92,
-     "views": 3697,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 6,
-     "instagram_reactions": 121,
-     "instagram_comments": 2,
-     "instagram_views": 3691,
-     "instagram_shares": 14,
-     "instagram_saves": 17,
-     "instagram_reach": 3081
-    },
     {
      "age_h": 1278.02,
      "views": 3697,
@@ -13112,27 +13301,27 @@
      "instagram_shares": 14,
      "instagram_saves": 17,
      "instagram_reach": 3081
+    },
+    {
+     "age_h": 1448.73,
+     "views": 3697,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 6,
+     "instagram_reactions": 121,
+     "instagram_comments": 2,
+     "instagram_views": 3691,
+     "instagram_shares": 14,
+     "instagram_saves": 17,
+     "instagram_reach": 3081
     }
    ],
-   "views_at_48h": 720.4606676591732
+   "views_at_48h": 716.4753349039555
   },
   "lite-20261009-1629": {
    "topic_key": "vishnu_purana-1-17",
    "due_at": "2026-10-09T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1259.67,
-     "views": 2846,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 6,
-     "instagram_reactions": 115,
-     "instagram_comments": 1,
-     "instagram_views": 2840,
-     "instagram_shares": 5,
-     "instagram_saves": 12,
-     "instagram_reach": 2279
-    },
     {
      "age_h": 1273.77,
      "views": 2846,
@@ -13327,27 +13516,27 @@
      "instagram_shares": 5,
      "instagram_saves": 12,
      "instagram_reach": 2279
+    },
+    {
+     "age_h": 1444.48,
+     "views": 2846,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 6,
+     "instagram_reactions": 115,
+     "instagram_comments": 1,
+     "instagram_views": 2840,
+     "instagram_shares": 5,
+     "instagram_saves": 12,
+     "instagram_reach": 2279
     }
    ],
-   "views_at_48h": 555.5550775465592
+   "views_at_48h": 552.4716617149202
   },
   "lite-20261010-0712": {
    "topic_key": "gita-6-35",
    "due_at": "2026-10-10T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1239.92,
-     "views": 1729,
-     "youtube_reactions": 2,
-     "youtube_comments": 0,
-     "youtube_views": 31,
-     "instagram_reactions": 67,
-     "instagram_comments": 2,
-     "instagram_views": 1698,
-     "instagram_shares": 3,
-     "instagram_saves": 12,
-     "instagram_reach": 1470
-    },
     {
      "age_h": 1254.02,
      "views": 1729,
@@ -13542,27 +13731,27 @@
      "instagram_shares": 3,
      "instagram_saves": 12,
      "instagram_reach": 1470
+    },
+    {
+     "age_h": 1424.73,
+     "views": 1729,
+     "youtube_reactions": 2,
+     "youtube_comments": 0,
+     "youtube_views": 31,
+     "instagram_reactions": 67,
+     "instagram_comments": 2,
+     "instagram_views": 1698,
+     "instagram_shares": 3,
+     "instagram_saves": 12,
+     "instagram_reach": 1470
     }
    ],
-   "views_at_48h": 340.1878349992679
+   "views_at_48h": 338.26991981507337
   },
   "lite-20261010-1321": {
    "topic_key": "ramayana-3-74",
    "due_at": "2026-10-10T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1235.67,
-     "views": 765,
-     "youtube_reactions": 1,
-     "youtube_comments": 0,
-     "youtube_views": 49,
-     "instagram_reactions": 35,
-     "instagram_comments": 1,
-     "instagram_views": 716,
-     "instagram_shares": 1,
-     "instagram_saves": 3,
-     "instagram_reach": 577
-    },
     {
      "age_h": 1249.77,
      "views": 765,
@@ -13757,27 +13946,27 @@
      "instagram_shares": 1,
      "instagram_saves": 3,
      "instagram_reach": 577
+    },
+    {
+     "age_h": 1420.48,
+     "views": 765,
+     "youtube_reactions": 1,
+     "youtube_comments": 0,
+     "youtube_views": 49,
+     "instagram_reactions": 35,
+     "instagram_comments": 1,
+     "instagram_views": 716,
+     "instagram_shares": 1,
+     "instagram_saves": 3,
+     "instagram_reach": 577
     }
    ],
-   "views_at_48h": 150.7755087012896
+   "views_at_48h": 149.92256576891194
   },
   "lite-20261011-0711": {
    "topic_key": "ramayana-4-6",
    "due_at": "2026-10-11T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1215.92,
-     "views": 2740,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 30,
-     "instagram_reactions": 105,
-     "instagram_comments": 0,
-     "instagram_views": 2710,
-     "instagram_shares": 1,
-     "instagram_saves": 11,
-     "instagram_reach": 2273
-    },
     {
      "age_h": 1230.02,
      "views": 2740,
@@ -13972,27 +14161,27 @@
      "instagram_shares": 1,
      "instagram_saves": 11,
      "instagram_reach": 2276
+    },
+    {
+     "age_h": 1400.73,
+     "views": 2741,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 30,
+     "instagram_reactions": 105,
+     "instagram_comments": 0,
+     "instagram_views": 2711,
+     "instagram_shares": 1,
+     "instagram_saves": 11,
+     "instagram_reach": 2276
     }
    ],
-   "views_at_48h": 544.4007069662731
+   "views_at_48h": 541.2714184012261
   },
   "lite-20261011-1322": {
    "topic_key": "ramayana-4-12",
    "due_at": "2026-10-11T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1211.67,
-     "views": 4180,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 63,
-     "instagram_reactions": 301,
-     "instagram_comments": 1,
-     "instagram_views": 4117,
-     "instagram_shares": 21,
-     "instagram_saves": 24,
-     "instagram_reach": 3323
-    },
     {
      "age_h": 1225.77,
      "views": 4180,
@@ -14187,27 +14376,27 @@
      "instagram_shares": 21,
      "instagram_saves": 24,
      "instagram_reach": 3324
+    },
+    {
+     "age_h": 1396.48,
+     "views": 4181,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 63,
+     "instagram_reactions": 301,
+     "instagram_comments": 1,
+     "instagram_views": 4118,
+     "instagram_shares": 21,
+     "instagram_saves": 24,
+     "instagram_reach": 3324
     }
    ],
-   "views_at_48h": 831.9643612012148
+   "views_at_48h": 827.1654889011186
   },
   "lite-20261012-0714": {
    "topic_key": "ramayana-5-36",
    "due_at": "2026-10-12T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1191.92,
-     "views": 591,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 23,
-     "instagram_reactions": 27,
-     "instagram_comments": 1,
-     "instagram_views": 568,
-     "instagram_shares": 0,
-     "instagram_saves": 3,
-     "instagram_reach": 488
-    },
     {
      "age_h": 1206.02,
      "views": 591,
@@ -14402,27 +14591,27 @@
      "instagram_shares": 0,
      "instagram_saves": 3,
      "instagram_reach": 489
+    },
+    {
+     "age_h": 1376.73,
+     "views": 591,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 23,
+     "instagram_reactions": 27,
+     "instagram_comments": 1,
+     "instagram_views": 568,
+     "instagram_shares": 0,
+     "instagram_saves": 3,
+     "instagram_reach": 489
     }
    ],
-   "views_at_48h": 118.599960939912
+   "views_at_48h": 117.90462588167793
   },
   "lite-20261012-1328": {
    "topic_key": "ramayana-5-38",
    "due_at": "2026-10-12T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1187.67,
-     "views": 4026,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 53,
-     "instagram_reactions": 166,
-     "instagram_comments": 1,
-     "instagram_views": 3973,
-     "instagram_shares": 4,
-     "instagram_saves": 14,
-     "instagram_reach": 3126
-    },
     {
      "age_h": 1201.77,
      "views": 4026,
@@ -14617,27 +14806,27 @@
      "instagram_shares": 4,
      "instagram_saves": 14,
      "instagram_reach": 3126
+    },
+    {
+     "age_h": 1372.48,
+     "views": 4026,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 53,
+     "instagram_reactions": 166,
+     "instagram_comments": 1,
+     "instagram_views": 3973,
+     "instagram_shares": 4,
+     "instagram_saves": 14,
+     "instagram_reach": 3126
     }
    ],
-   "views_at_48h": 809.3688689971309
+   "views_at_48h": 804.6068211235331
   },
   "lite-20261013-0715": {
    "topic_key": "ramayana-6-18",
    "due_at": "2026-10-13T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1167.92,
-     "views": 3134,
-     "youtube_reactions": 1,
-     "youtube_comments": 0,
-     "youtube_views": 50,
-     "instagram_reactions": 103,
-     "instagram_comments": 0,
-     "instagram_views": 3084,
-     "instagram_shares": 3,
-     "instagram_saves": 11,
-     "instagram_reach": 2587
-    },
     {
      "age_h": 1182.02,
      "views": 3134,
@@ -14832,27 +15021,27 @@
      "instagram_shares": 3,
      "instagram_saves": 11,
      "instagram_reach": 2587
+    },
+    {
+     "age_h": 1352.73,
+     "views": 3134,
+     "youtube_reactions": 1,
+     "youtube_comments": 0,
+     "youtube_views": 50,
+     "instagram_reactions": 102,
+     "instagram_comments": 0,
+     "instagram_views": 3084,
+     "instagram_shares": 3,
+     "instagram_saves": 11,
+     "instagram_reach": 2587
     }
    ],
-   "views_at_48h": 635.3500421068734
+   "views_at_48h": 631.5492130901968
   },
   "lite-20261013-1327": {
    "topic_key": "mahabharata-14-90",
    "due_at": "2026-10-13T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1163.67,
-     "views": 3381,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 35,
-     "instagram_reactions": 84,
-     "instagram_comments": 1,
-     "instagram_views": 3346,
-     "instagram_shares": 6,
-     "instagram_saves": 11,
-     "instagram_reach": 2737
-    },
     {
      "age_h": 1177.77,
      "views": 3381,
@@ -15047,27 +15236,27 @@
      "instagram_shares": 6,
      "instagram_saves": 11,
      "instagram_reach": 2738
+    },
+    {
+     "age_h": 1348.48,
+     "views": 3382,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 35,
+     "instagram_reactions": 83,
+     "instagram_comments": 1,
+     "instagram_views": 3347,
+     "instagram_shares": 6,
+     "instagram_saves": 11,
+     "instagram_reach": 2738
     }
    ],
-   "views_at_48h": 686.6744216323241
+   "views_at_48h": 682.5516887867997
   },
   "lite-20261014-1340": {
    "topic_key": "ramayana-5-37",
    "due_at": "2026-10-14T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1139.67,
-     "views": 3073,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 32,
-     "instagram_reactions": 140,
-     "instagram_comments": 1,
-     "instagram_views": 3041,
-     "instagram_shares": 7,
-     "instagram_saves": 10,
-     "instagram_reach": 2457
-    },
     {
      "age_h": 1153.77,
      "views": 3073,
@@ -15262,27 +15451,27 @@
      "instagram_shares": 7,
      "instagram_saves": 10,
      "instagram_reach": 2457
+    },
+    {
+     "age_h": 1324.48,
+     "views": 3073,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 32,
+     "instagram_reactions": 140,
+     "instagram_comments": 1,
+     "instagram_views": 3041,
+     "instagram_shares": 7,
+     "instagram_saves": 10,
+     "instagram_reach": 2457
     }
    ],
-   "views_at_48h": 630.6575811849875
+   "views_at_48h": 626.7921630935068
   },
   "lite-20261015-0726": {
    "topic_key": "ramayana-5-48",
    "due_at": "2026-10-15T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1119.92,
-     "views": 3673,
-     "youtube_reactions": 7,
-     "youtube_comments": 0,
-     "youtube_views": 177,
-     "instagram_reactions": 265,
-     "instagram_comments": 2,
-     "instagram_views": 3496,
-     "instagram_shares": 22,
-     "instagram_saves": 18,
-     "instagram_reach": 2670
-    },
     {
      "age_h": 1134.02,
      "views": 3673,
@@ -15477,27 +15666,27 @@
      "instagram_shares": 22,
      "instagram_saves": 18,
      "instagram_reach": 2670
+    },
+    {
+     "age_h": 1304.73,
+     "views": 3673,
+     "youtube_reactions": 7,
+     "youtube_comments": 0,
+     "youtube_views": 177,
+     "instagram_reactions": 265,
+     "instagram_comments": 2,
+     "instagram_views": 3496,
+     "instagram_shares": 22,
+     "instagram_saves": 18,
+     "instagram_reach": 2670
     }
    ],
-   "views_at_48h": 760.4103978385215
+   "views_at_48h": 755.6682755023262
   },
   "lite-20261015-1655": {
    "topic_key": "ramayana-4-18",
    "due_at": "2026-10-15T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1115.67,
-     "views": 2868,
-     "youtube_reactions": 1,
-     "youtube_comments": 0,
-     "youtube_views": 53,
-     "instagram_reactions": 108,
-     "instagram_comments": 0,
-     "instagram_views": 2815,
-     "instagram_shares": 3,
-     "instagram_saves": 9,
-     "instagram_reach": 2202
-    },
     {
      "age_h": 1129.77,
      "views": 2868,
@@ -15692,27 +15881,27 @@
      "instagram_shares": 3,
      "instagram_saves": 9,
      "instagram_reach": 2202
+    },
+    {
+     "age_h": 1300.48,
+     "views": 2868,
+     "youtube_reactions": 1,
+     "youtube_comments": 0,
+     "youtube_views": 53,
+     "instagram_reactions": 108,
+     "instagram_comments": 0,
+     "instagram_views": 2815,
+     "instagram_shares": 3,
+     "instagram_saves": 9,
+     "instagram_reach": 2202
     }
    ],
-   "views_at_48h": 594.8834517987686
+   "views_at_48h": 591.159599929009
   },
   "lite-20261016-1340": {
    "topic_key": "ramayana-6-31",
    "due_at": "2026-10-16T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1091.67,
-     "views": 2738,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 122,
-     "instagram_reactions": 80,
-     "instagram_comments": 0,
-     "instagram_views": 2616,
-     "instagram_shares": 3,
-     "instagram_saves": 14,
-     "instagram_reach": 2030
-    },
     {
      "age_h": 1105.77,
      "views": 2738,
@@ -15907,27 +16096,27 @@
      "instagram_shares": 3,
      "instagram_saves": 14,
      "instagram_reach": 2033
+    },
+    {
+     "age_h": 1276.48,
+     "views": 2739,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 122,
+     "instagram_reactions": 80,
+     "instagram_comments": 0,
+     "instagram_views": 2617,
+     "instagram_shares": 3,
+     "instagram_saves": 14,
+     "instagram_reach": 2033
     }
    ],
-   "views_at_48h": 574.1275331831853
+   "views_at_48h": 570.4553544582119
   },
   "lite-20261017-0725": {
    "topic_key": "ramayana-2-96",
    "due_at": "2026-10-17T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1071.92,
-     "views": 2061,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 13,
-     "instagram_reactions": 63,
-     "instagram_comments": 0,
-     "instagram_views": 2048,
-     "instagram_shares": 0,
-     "instagram_saves": 5,
-     "instagram_reach": 1700
-    },
     {
      "age_h": 1086.02,
      "views": 2061,
@@ -16122,27 +16311,27 @@
      "instagram_shares": 0,
      "instagram_saves": 5,
      "instagram_reach": 1700
+    },
+    {
+     "age_h": 1256.73,
+     "views": 2061,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 13,
+     "instagram_reactions": 63,
+     "instagram_comments": 0,
+     "instagram_views": 2048,
+     "instagram_shares": 0,
+     "instagram_saves": 5,
+     "instagram_reach": 1700
     }
    ],
-   "views_at_48h": 436.1314681512383
+   "views_at_48h": 433.2910304939383
   },
   "lite-20261017-1331": {
    "topic_key": "ramayana-1-42",
    "due_at": "2026-10-17T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1067.67,
-     "views": 804,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 26,
-     "instagram_reactions": 22,
-     "instagram_comments": 0,
-     "instagram_views": 778,
-     "instagram_shares": 1,
-     "instagram_saves": 3,
-     "instagram_reach": 643
-    },
     {
      "age_h": 1081.77,
      "views": 804,
@@ -16337,27 +16526,27 @@
      "instagram_shares": 1,
      "instagram_saves": 3,
      "instagram_reach": 643
+    },
+    {
+     "age_h": 1252.48,
+     "views": 804,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 26,
+     "instagram_reactions": 22,
+     "instagram_comments": 0,
+     "instagram_views": 778,
+     "instagram_shares": 1,
+     "instagram_saves": 3,
+     "instagram_reach": 643
     }
    ],
-   "views_at_48h": 170.47399841485355
+   "views_at_48h": 169.35935881427292
   },
   "lite-20261018-0725": {
    "topic_key": "ramayana-6-57",
    "due_at": "2026-10-18T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1047.92,
-     "views": 4362,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 5,
-     "instagram_reactions": 167,
-     "instagram_comments": 0,
-     "instagram_views": 4357,
-     "instagram_shares": 4,
-     "instagram_saves": 15,
-     "instagram_reach": 3477
-    },
     {
      "age_h": 1062.02,
      "views": 4362,
@@ -16552,27 +16741,27 @@
      "instagram_shares": 4,
      "instagram_saves": 15,
      "instagram_reach": 3477
+    },
+    {
+     "age_h": 1232.73,
+     "views": 4362,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 5,
+     "instagram_reactions": 166,
+     "instagram_comments": 0,
+     "instagram_views": 4357,
+     "instagram_shares": 4,
+     "instagram_saves": 15,
+     "instagram_reach": 3477
     }
    ],
-   "views_at_48h": 933.5599570728608
+   "views_at_48h": 927.3420052314934
   },
   "lite-20261018-1331": {
    "topic_key": "ramayana-4-3",
    "due_at": "2026-10-18T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1043.67,
-     "views": 508,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 14,
-     "instagram_reactions": 29,
-     "instagram_comments": 0,
-     "instagram_views": 494,
-     "instagram_shares": 1,
-     "instagram_saves": 4,
-     "instagram_reach": 408
-    },
     {
      "age_h": 1057.77,
      "views": 508,
@@ -16767,27 +16956,27 @@
      "instagram_shares": 1,
      "instagram_saves": 4,
      "instagram_reach": 408
+    },
+    {
+     "age_h": 1228.48,
+     "views": 508,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 14,
+     "instagram_reactions": 29,
+     "instagram_comments": 0,
+     "instagram_views": 494,
+     "instagram_shares": 1,
+     "instagram_saves": 4,
+     "instagram_reach": 408
     }
    ],
-   "views_at_48h": 108.94385303805653
+   "views_at_48h": 108.2153100716371
   },
   "lite-20261019-0742": {
    "topic_key": "ramayana-3-68",
    "due_at": "2026-10-19T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1023.92,
-     "views": 2428,
-     "youtube_reactions": 1,
-     "youtube_comments": 0,
-     "youtube_views": 91,
-     "instagram_reactions": 166,
-     "instagram_comments": 1,
-     "instagram_views": 2337,
-     "instagram_shares": 7,
-     "instagram_saves": 16,
-     "instagram_reach": 1985
-    },
     {
      "age_h": 1038.02,
      "views": 2428,
@@ -16982,27 +17171,27 @@
      "instagram_shares": 7,
      "instagram_saves": 16,
      "instagram_reach": 1985
+    },
+    {
+     "age_h": 1208.73,
+     "views": 2428,
+     "youtube_reactions": 1,
+     "youtube_comments": 0,
+     "youtube_views": 91,
+     "instagram_reactions": 166,
+     "instagram_comments": 1,
+     "instagram_views": 2337,
+     "instagram_shares": 7,
+     "instagram_saves": 16,
+     "instagram_reach": 1985
     }
    ],
-   "views_at_48h": 525.6979555746352
+   "views_at_48h": 522.1153246615082
   },
   "lite-20261019-1349": {
    "topic_key": "ramayana-6-81",
    "due_at": "2026-10-19T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 1019.67,
-     "views": 1237,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 20,
-     "instagram_reactions": 26,
-     "instagram_comments": 0,
-     "instagram_views": 1217,
-     "instagram_shares": 0,
-     "instagram_saves": 5,
-     "instagram_reach": 953
-    },
     {
      "age_h": 1033.77,
      "views": 1237,
@@ -17197,27 +17386,27 @@
      "instagram_shares": 0,
      "instagram_saves": 5,
      "instagram_reach": 953
+    },
+    {
+     "age_h": 1204.48,
+     "views": 1237,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 20,
+     "instagram_reactions": 25,
+     "instagram_comments": 0,
+     "instagram_views": 1217,
+     "instagram_shares": 0,
+     "instagram_saves": 5,
+     "instagram_reach": 953
     }
    ],
-   "views_at_48h": 268.38639528008457
+   "views_at_48h": 266.5497968845916
   },
   "lite-20261027-1150": {
    "topic_key": "ramayana-6-60",
    "due_at": "2026-10-27T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 831.92,
-     "views": 1978,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 0,
-     "instagram_reactions": 78,
-     "instagram_comments": 0,
-     "instagram_views": 1978,
-     "instagram_shares": 1,
-     "instagram_saves": 4,
-     "instagram_reach": 1641
-    },
     {
      "age_h": 846.02,
      "views": 1978,
@@ -17412,27 +17601,27 @@
      "instagram_shares": 1,
      "instagram_saves": 4,
      "instagram_reach": 1641
+    },
+    {
+     "age_h": 1016.73,
+     "views": 1978,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 0,
+     "instagram_reactions": 77,
+     "instagram_comments": 0,
+     "instagram_views": 1978,
+     "instagram_shares": 1,
+     "instagram_saves": 4,
+     "instagram_reach": 1641
     }
    ],
-   "views_at_48h": 475.1230753443628
+   "views_at_48h": 471.1471745169633
   },
   "lite-20261027-1350": {
    "topic_key": "ramayana-1-75",
    "due_at": "2026-10-27T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 827.67,
-     "views": 2660,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 0,
-     "instagram_reactions": 66,
-     "instagram_comments": 0,
-     "instagram_views": 2660,
-     "instagram_shares": 0,
-     "instagram_saves": 4,
-     "instagram_reach": 1977
-    },
     {
      "age_h": 841.77,
      "views": 2660,
@@ -17627,27 +17816,27 @@
      "instagram_shares": 0,
      "instagram_saves": 4,
      "instagram_reach": 1977
+    },
+    {
+     "age_h": 1012.48,
+     "views": 2660,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 0,
+     "instagram_reactions": 66,
+     "instagram_comments": 0,
+     "instagram_views": 2660,
+     "instagram_shares": 0,
+     "instagram_saves": 4,
+     "instagram_reach": 1977
     }
    ],
-   "views_at_48h": 640.5804030296739
+   "views_at_48h": 635.1927513964849
   },
   "lite-20261102-1352": {
    "topic_key": "ramayana-6-108",
    "due_at": "2026-11-03T12:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 668.92,
-     "views": 3277,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 67,
-     "instagram_reactions": 159,
-     "instagram_comments": 1,
-     "instagram_views": 3210,
-     "instagram_shares": 60,
-     "instagram_saves": 13,
-     "instagram_reach": 2559
-    },
     {
      "age_h": 683.02,
      "views": 3278,
@@ -17842,27 +18031,27 @@
      "instagram_shares": 60,
      "instagram_saves": 13,
      "instagram_reach": 2559
+    },
+    {
+     "age_h": 853.73,
+     "views": 3278,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 67,
+     "instagram_reactions": 159,
+     "instagram_comments": 1,
+     "instagram_views": 3211,
+     "instagram_shares": 60,
+     "instagram_saves": 13,
+     "instagram_reach": 2559
     }
    ],
-   "views_at_48h": 877.8290917766575
+   "views_at_48h": 868.9861557522372
   },
   "lite-20261103-0349": {
    "topic_key": "ramayana-5-54",
    "due_at": "2026-11-03T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 663.92,
-     "views": 2639,
-     "youtube_reactions": 1,
-     "youtube_comments": 0,
-     "youtube_views": 87,
-     "instagram_reactions": 217,
-     "instagram_comments": 1,
-     "instagram_views": 2552,
-     "instagram_shares": 5,
-     "instagram_saves": 5,
-     "instagram_reach": 2113
-    },
     {
      "age_h": 678.02,
      "views": 2639,
@@ -18057,27 +18246,27 @@
      "instagram_shares": 5,
      "instagram_saves": 5,
      "instagram_reach": 2113
+    },
+    {
+     "age_h": 848.73,
+     "views": 2639,
+     "youtube_reactions": 1,
+     "youtube_comments": 0,
+     "youtube_views": 87,
+     "instagram_reactions": 217,
+     "instagram_comments": 1,
+     "instagram_views": 2552,
+     "instagram_shares": 5,
+     "instagram_saves": 5,
+     "instagram_reach": 2113
     }
    ],
-   "views_at_48h": 709.5812531952425
+   "views_at_48h": 702.1643187594498
   },
   "lite-20261104-0200": {
    "topic_key": "ramayana-6-50",
    "due_at": "2026-11-04T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 639.92,
-     "views": 2899,
-     "youtube_reactions": 2,
-     "youtube_comments": 0,
-     "youtube_views": 41,
-     "instagram_reactions": 158,
-     "instagram_comments": 0,
-     "instagram_views": 2858,
-     "instagram_shares": 6,
-     "instagram_saves": 11,
-     "instagram_reach": 2316
-    },
     {
      "age_h": 654.02,
      "views": 2899,
@@ -18272,27 +18461,27 @@
      "instagram_shares": 6,
      "instagram_saves": 11,
      "instagram_reach": 2316
+    },
+    {
+     "age_h": 824.73,
+     "views": 2899,
+     "youtube_reactions": 2,
+     "youtube_comments": 0,
+     "youtube_views": 41,
+     "instagram_reactions": 157,
+     "instagram_comments": 0,
+     "instagram_views": 2858,
+     "instagram_shares": 6,
+     "instagram_saves": 11,
+     "instagram_reach": 2316
     }
    ],
-   "views_at_48h": 793.9734719965645
+   "views_at_48h": 785.3682125341235
   },
   "lite-20261105-1352": {
    "topic_key": "ramayana-6-105",
    "due_at": "2026-11-05T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 615.92,
-     "views": 2572,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 23,
-     "instagram_reactions": 128,
-     "instagram_comments": 2,
-     "instagram_views": 2549,
-     "instagram_shares": 9,
-     "instagram_saves": 13,
-     "instagram_reach": 2089
-    },
     {
      "age_h": 630.02,
      "views": 2572,
@@ -18487,27 +18676,27 @@
      "instagram_shares": 9,
      "instagram_saves": 13,
      "instagram_reach": 2090
+    },
+    {
+     "age_h": 800.73,
+     "views": 2573,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 23,
+     "instagram_reactions": 128,
+     "instagram_comments": 2,
+     "instagram_views": 2550,
+     "instagram_shares": 9,
+     "instagram_saves": 13,
+     "instagram_reach": 2090
     }
    ],
-   "views_at_48h": 718.008242169151
+   "views_at_48h": 709.9281788395954
   },
   "lite-20261107-0139": {
    "topic_key": "ramayana-4-63",
    "due_at": "2026-11-07T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 567.92,
-     "views": 2335,
-     "youtube_reactions": 1,
-     "youtube_comments": 0,
-     "youtube_views": 102,
-     "instagram_reactions": 74,
-     "instagram_comments": 0,
-     "instagram_views": 2233,
-     "instagram_shares": 4,
-     "instagram_saves": 9,
-     "instagram_reach": 1851
-    },
     {
      "age_h": 582.02,
      "views": 2336,
@@ -18702,27 +18891,27 @@
      "instagram_shares": 4,
      "instagram_saves": 9,
      "instagram_reach": 1852
+    },
+    {
+     "age_h": 752.73,
+     "views": 2340,
+     "youtube_reactions": 1,
+     "youtube_comments": 0,
+     "youtube_views": 106,
+     "instagram_reactions": 74,
+     "instagram_comments": 0,
+     "instagram_views": 2234,
+     "instagram_shares": 4,
+     "instagram_saves": 9,
+     "instagram_reach": 1852
     }
    ],
-   "views_at_48h": 678.8345248708567
+   "views_at_48h": 670.8485769035881
   },
   "lite-20261107-1950": {
    "topic_key": "ramayana-5-27",
    "due_at": "2026-11-07T21:45:00+05:30",
    "snapshots": [
-    {
-     "age_h": 563.67,
-     "views": 3169,
-     "youtube_reactions": 5,
-     "youtube_comments": 0,
-     "youtube_views": 282,
-     "instagram_reactions": 45,
-     "instagram_comments": 0,
-     "instagram_views": 2887,
-     "instagram_shares": 1,
-     "instagram_saves": 5,
-     "instagram_reach": 2344
-    },
     {
      "age_h": 577.77,
      "views": 3173,
@@ -18917,27 +19106,27 @@
      "instagram_shares": 1,
      "instagram_saves": 5,
      "instagram_reach": 2344
+    },
+    {
+     "age_h": 748.48,
+     "views": 3174,
+     "youtube_reactions": 5,
+     "youtube_comments": 0,
+     "youtube_views": 286,
+     "instagram_reactions": 44,
+     "instagram_comments": 0,
+     "instagram_views": 2888,
+     "instagram_shares": 1,
+     "instagram_saves": 5,
+     "instagram_reach": 2344
     }
    ],
-   "views_at_48h": 924.7628980364411
+   "views_at_48h": 914.5620933694888
   },
   "lite-20261108-1321": {
    "topic_key": "ramayana-2-46",
    "due_at": "2026-11-08T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 543.92,
-     "views": 2454,
-     "youtube_reactions": 16,
-     "youtube_comments": 0,
-     "youtube_views": 467,
-     "instagram_reactions": 81,
-     "instagram_comments": 0,
-     "instagram_views": 1987,
-     "instagram_shares": 3,
-     "instagram_saves": 4,
-     "instagram_reach": 1654
-    },
     {
      "age_h": 558.02,
      "views": 2457,
@@ -19132,27 +19321,27 @@
      "instagram_shares": 3,
      "instagram_saves": 4,
      "instagram_reach": 1655
+    },
+    {
+     "age_h": 728.73,
+     "views": 2463,
+     "youtube_reactions": 16,
+     "youtube_comments": 0,
+     "youtube_views": 475,
+     "instagram_reactions": 80,
+     "instagram_comments": 0,
+     "instagram_views": 1988,
+     "instagram_shares": 3,
+     "instagram_saves": 4,
+     "instagram_reach": 1655
     }
    ],
-   "views_at_48h": 729.0002260680686
+   "views_at_48h": 720.6110091548551
   },
   "lite-20261108-2000": {
    "topic_key": "ramayana-6-120",
    "due_at": "2026-11-09T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 519.92,
-     "views": 2848,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 36,
-     "instagram_reactions": 168,
-     "instagram_comments": 0,
-     "instagram_views": 2812,
-     "instagram_shares": 5,
-     "instagram_saves": 2,
-     "instagram_reach": 2373
-    },
     {
      "age_h": 534.02,
      "views": 2851,
@@ -19347,27 +19536,27 @@
      "instagram_shares": 5,
      "instagram_saves": 2,
      "instagram_reach": 2373
+    },
+    {
+     "age_h": 704.73,
+     "views": 2852,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 39,
+     "instagram_reactions": 166,
+     "instagram_comments": 0,
+     "instagram_views": 2813,
+     "instagram_shares": 5,
+     "instagram_saves": 2,
+     "instagram_reach": 2373
     }
    ],
-   "views_at_48h": 865.3510832646356
+   "views_at_48h": 854.7499317277232
   },
   "lite-20261110-0305": {
    "topic_key": "ramayana-4-11",
    "due_at": "2026-11-10T12:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 500.92,
-     "views": 1815,
-     "youtube_reactions": 10,
-     "youtube_comments": 0,
-     "youtube_views": 248,
-     "instagram_reactions": 50,
-     "instagram_comments": 0,
-     "instagram_views": 1567,
-     "instagram_shares": 2,
-     "instagram_saves": 2,
-     "instagram_reach": 1193
-    },
     {
      "age_h": 515.02,
      "views": 1815,
@@ -19562,27 +19751,27 @@
      "instagram_shares": 2,
      "instagram_saves": 2,
      "instagram_reach": 1193
+    },
+    {
+     "age_h": 685.73,
+     "views": 1819,
+     "youtube_reactions": 10,
+     "youtube_comments": 0,
+     "youtube_views": 252,
+     "instagram_reactions": 50,
+     "instagram_comments": 0,
+     "instagram_views": 1567,
+     "instagram_shares": 2,
+     "instagram_saves": 2,
+     "instagram_reach": 1193
     }
    ],
-   "views_at_48h": 561.8405261376829
+   "views_at_48h": 554.0962370360222
   },
   "lite-20261110-1416": {
    "topic_key": "ramayana-1-66",
    "due_at": "2026-11-10T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 495.92,
-     "views": 2103,
-     "youtube_reactions": 2,
-     "youtube_comments": 0,
-     "youtube_views": 58,
-     "instagram_reactions": 43,
-     "instagram_comments": 1,
-     "instagram_views": 2045,
-     "instagram_shares": 1,
-     "instagram_saves": 3,
-     "instagram_reach": 1777
-    },
     {
      "age_h": 510.02,
      "views": 2103,
@@ -19777,27 +19966,27 @@
      "instagram_shares": 1,
      "instagram_saves": 3,
      "instagram_reach": 1777
+    },
+    {
+     "age_h": 680.73,
+     "views": 2104,
+     "youtube_reactions": 2,
+     "youtube_comments": 0,
+     "youtube_views": 58,
+     "instagram_reactions": 43,
+     "instagram_comments": 1,
+     "instagram_views": 2046,
+     "instagram_shares": 1,
+     "instagram_saves": 3,
+     "instagram_reach": 1777
     }
    ],
-   "views_at_48h": 654.2655896871586
+   "views_at_48h": 645.1582985797096
   },
   "lite-20261111-1455": {
    "topic_key": "ramayana-3-71",
    "due_at": "2026-11-11T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 471.92,
-     "views": 3413,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 53,
-     "instagram_reactions": 123,
-     "instagram_comments": 0,
-     "instagram_views": 3360,
-     "instagram_shares": 18,
-     "instagram_saves": 18,
-     "instagram_reach": 2573
-    },
     {
      "age_h": 486.02,
      "views": 3414,
@@ -19992,27 +20181,27 @@
      "instagram_shares": 18,
      "instagram_saves": 18,
      "instagram_reach": 2574
+    },
+    {
+     "age_h": 656.73,
+     "views": 3416,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 55,
+     "instagram_reactions": 122,
+     "instagram_comments": 0,
+     "instagram_views": 3361,
+     "instagram_shares": 18,
+     "instagram_saves": 18,
+     "instagram_reach": 2574
     }
    ],
-   "views_at_48h": 1088.4856687277043
+   "views_at_48h": 1072.8946135266485
   },
   "lite-20261112-1415": {
    "topic_key": "ramayana-4-50",
    "due_at": "2026-11-12T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 447.92,
-     "views": 1855,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 16,
-     "instagram_reactions": 128,
-     "instagram_comments": 1,
-     "instagram_views": 1839,
-     "instagram_shares": 4,
-     "instagram_saves": 2,
-     "instagram_reach": 1389
-    },
     {
      "age_h": 462.02,
      "views": 1855,
@@ -20207,27 +20396,27 @@
      "instagram_shares": 4,
      "instagram_saves": 2,
      "instagram_reach": 1389
+    },
+    {
+     "age_h": 632.73,
+     "views": 1856,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 17,
+     "instagram_reactions": 128,
+     "instagram_comments": 1,
+     "instagram_views": 1839,
+     "instagram_shares": 4,
+     "instagram_saves": 2,
+     "instagram_reach": 1389
     }
    ],
-   "views_at_48h": 607.2455003505725
+   "views_at_48h": 597.9076977218322
   },
   "lite-20261113-0028": {
    "topic_key": "ramayana-1-30",
    "due_at": "2026-11-13T12:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 428.92,
-     "views": 1759,
-     "youtube_reactions": 3,
-     "youtube_comments": 0,
-     "youtube_views": 179,
-     "instagram_reactions": 25,
-     "instagram_comments": 0,
-     "instagram_views": 1580,
-     "instagram_shares": 1,
-     "instagram_saves": 1,
-     "instagram_reach": 1305
-    },
     {
      "age_h": 443.02,
      "views": 1759,
@@ -20422,27 +20611,27 @@
      "instagram_shares": 1,
      "instagram_saves": 1,
      "instagram_reach": 1305
+    },
+    {
+     "age_h": 613.73,
+     "views": 1759,
+     "youtube_reactions": 3,
+     "youtube_comments": 0,
+     "youtube_views": 179,
+     "instagram_reactions": 25,
+     "instagram_comments": 0,
+     "instagram_views": 1580,
+     "instagram_shares": 1,
+     "instagram_saves": 1,
+     "instagram_reach": 1305
     }
    ],
-   "views_at_48h": 588.4347465096998
+   "views_at_48h": 578.9949712574854
   },
   "lite-20261113-1408": {
    "topic_key": "ramayana-5-3",
    "due_at": "2026-11-13T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 423.92,
-     "views": 2846,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 24,
-     "instagram_reactions": 110,
-     "instagram_comments": 0,
-     "instagram_views": 2822,
-     "instagram_shares": 0,
-     "instagram_saves": 1,
-     "instagram_reach": 2144
-    },
     {
      "age_h": 438.02,
      "views": 2846,
@@ -20637,27 +20826,27 @@
      "instagram_shares": 0,
      "instagram_saves": 1,
      "instagram_reach": 2144
+    },
+    {
+     "age_h": 608.73,
+     "views": 2846,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 24,
+     "instagram_reactions": 109,
+     "instagram_comments": 0,
+     "instagram_views": 2822,
+     "instagram_shares": 0,
+     "instagram_saves": 1,
+     "instagram_reach": 2144
     }
    ],
-   "views_at_48h": 957.6648803329961
+   "views_at_48h": 942.1250341264991
   },
   "lite-20261114-0200": {
    "topic_key": "ramayana-1-62",
    "due_at": "2026-11-14T12:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 404.92,
-     "views": 831,
-     "youtube_reactions": 1,
-     "youtube_comments": 0,
-     "youtube_views": 56,
-     "instagram_reactions": 5,
-     "instagram_comments": 0,
-     "instagram_views": 775,
-     "instagram_shares": 0,
-     "instagram_saves": 2,
-     "instagram_reach": 646
-    },
     {
      "age_h": 419.02,
      "views": 831,
@@ -20852,27 +21041,27 @@
      "instagram_shares": 0,
      "instagram_saves": 2,
      "instagram_reach": 646
+    },
+    {
+     "age_h": 589.73,
+     "views": 831,
+     "youtube_reactions": 1,
+     "youtube_comments": 0,
+     "youtube_views": 56,
+     "instagram_reactions": 5,
+     "instagram_comments": 0,
+     "instagram_views": 775,
+     "instagram_shares": 0,
+     "instagram_saves": 2,
+     "instagram_reach": 646
     }
    ],
-   "views_at_48h": 286.11262927291006
+   "views_at_48h": 281.2575997732226
   },
   "lite-20261114-1326": {
    "topic_key": "ramayana-6-119",
    "due_at": "2026-11-14T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 399.92,
-     "views": 2392,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 14,
-     "instagram_reactions": 36,
-     "instagram_comments": 0,
-     "instagram_views": 2378,
-     "instagram_shares": 0,
-     "instagram_saves": 2,
-     "instagram_reach": 1837
-    },
     {
      "age_h": 414.02,
      "views": 2392,
@@ -21067,27 +21256,27 @@
      "instagram_shares": 0,
      "instagram_saves": 2,
      "instagram_reach": 1837
+    },
+    {
+     "age_h": 584.73,
+     "views": 2392,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 14,
+     "instagram_reactions": 36,
+     "instagram_comments": 0,
+     "instagram_views": 2378,
+     "instagram_shares": 0,
+     "instagram_saves": 2,
+     "instagram_reach": 1837
     }
    ],
-   "views_at_48h": 828.6959800828535
+   "views_at_48h": 814.462575858483
   },
   "lite-20261114-2027": {
    "topic_key": "ramayana-6-22",
    "due_at": "2026-11-15T12:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 380.92,
-     "views": 2124,
-     "youtube_reactions": 1,
-     "youtube_comments": 0,
-     "youtube_views": 123,
-     "instagram_reactions": 66,
-     "instagram_comments": 0,
-     "instagram_views": 2001,
-     "instagram_shares": 3,
-     "instagram_saves": 4,
-     "instagram_reach": 1621
-    },
     {
      "age_h": 395.02,
      "views": 2124,
@@ -21282,27 +21471,27 @@
      "instagram_shares": 3,
      "instagram_saves": 4,
      "instagram_reach": 1621
+    },
+    {
+     "age_h": 565.73,
+     "views": 2124,
+     "youtube_reactions": 1,
+     "youtube_comments": 0,
+     "youtube_views": 123,
+     "instagram_reactions": 66,
+     "instagram_comments": 0,
+     "instagram_views": 2001,
+     "instagram_shares": 3,
+     "instagram_saves": 4,
+     "instagram_reach": 1621
     }
    ],
-   "views_at_48h": 753.9772522724013
+   "views_at_48h": 740.3985997946611
   },
   "lite-20261117-0211": {
    "topic_key": "ramayana-4-66",
    "due_at": "2026-11-17T12:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 332.92,
-     "views": 2205,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 4,
-     "instagram_reactions": 95,
-     "instagram_comments": 0,
-     "instagram_views": 2201,
-     "instagram_shares": 0,
-     "instagram_saves": 3,
-     "instagram_reach": 1782
-    },
     {
      "age_h": 347.02,
      "views": 2205,
@@ -21497,27 +21686,27 @@
      "instagram_shares": 0,
      "instagram_saves": 3,
      "instagram_reach": 1785
+    },
+    {
+     "age_h": 517.73,
+     "views": 2208,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 5,
+     "instagram_reactions": 95,
+     "instagram_comments": 0,
+     "instagram_views": 2203,
+     "instagram_shares": 0,
+     "instagram_saves": 3,
+     "instagram_reach": 1785
     }
    ],
-   "views_at_48h": 837.2579298178628
+   "views_at_48h": 820.0719544584541
   },
   "lite-20261117-1511": {
    "topic_key": "ramayana-2-112",
    "due_at": "2026-11-17T17:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 327.92,
-     "views": 762,
-     "youtube_reactions": 4,
-     "youtube_comments": 0,
-     "youtube_views": 145,
-     "instagram_reactions": 33,
-     "instagram_comments": 0,
-     "instagram_views": 617,
-     "instagram_shares": 0,
-     "instagram_saves": 1,
-     "instagram_reach": 506
-    },
     {
      "age_h": 342.02,
      "views": 762,
@@ -21712,27 +21901,27 @@
      "instagram_shares": 0,
      "instagram_saves": 1,
      "instagram_reach": 508
+    },
+    {
+     "age_h": 512.73,
+     "views": 765,
+     "youtube_reactions": 4,
+     "youtube_comments": 0,
+     "youtube_views": 145,
+     "instagram_reactions": 33,
+     "instagram_comments": 0,
+     "instagram_views": 620,
+     "instagram_shares": 0,
+     "instagram_saves": 1,
+     "instagram_reach": 508
     }
    ],
-   "views_at_48h": 291.53562850612377
+   "views_at_48h": 285.46300862053
   },
   "lite-20261118-0100": {
    "topic_key": "mahabharata-3-53",
    "due_at": "2026-11-18T12:30:00+05:30",
    "snapshots": [
-    {
-     "age_h": 308.92,
-     "views": 2134,
-     "youtube_reactions": 0,
-     "youtube_comments": 0,
-     "youtube_views": 15,
-     "instagram_reactions": 71,
-     "instagram_comments": 0,
-     "instagram_views": 2119,
-     "instagram_shares": 12,
-     "instagram_saves": 13,
-     "instagram_reach": 1601
-    },
     {
      "age_h": 323.02,
      "views": 2136,
@@ -21927,9 +22116,22 @@
      "instagram_shares": 12,
      "instagram_saves": 13,
      "instagram_reach": 1615
+    },
+    {
+     "age_h": 493.73,
+     "views": 2158,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 16,
+     "instagram_reactions": 71,
+     "instagram_comments": 0,
+     "instagram_views": 2142,
+     "instagram_shares": 12,
+     "instagram_saves": 13,
+     "instagram_reach": 1615
     }
    ],
-   "views_at_48h": 841.1859702776776
+   "views_at_48h": 823.3929811979066
   },
   "lite-20261202-1044": {
    "topic_key": "ramayana-5-50",
@@ -22097,6 +22299,19 @@
      "instagram_shares": 1,
      "instagram_saves": 3,
      "instagram_reach": 542
+    },
+    {
+     "age_h": 152.73,
+     "views": 942,
+     "youtube_reactions": 14,
+     "youtube_comments": 0,
+     "youtube_views": 252,
+     "instagram_reactions": 74,
+     "instagram_comments": 1,
+     "instagram_views": 690,
+     "instagram_shares": 1,
+     "instagram_saves": 3,
+     "instagram_reach": 542
     }
    ],
    "views_at_48h": 914.3180778032037
@@ -22241,6 +22456,19 @@
      "instagram_shares": 0,
      "instagram_saves": 3,
      "instagram_reach": 1211
+    },
+    {
+     "age_h": 133.73,
+     "views": 1814,
+     "youtube_reactions": 8,
+     "youtube_comments": 0,
+     "youtube_views": 152,
+     "instagram_reactions": 76,
+     "instagram_comments": 1,
+     "instagram_views": 1662,
+     "instagram_shares": 0,
+     "instagram_saves": 3,
+     "instagram_reach": 1211
     }
    ],
    "views_at_48h": 1780.591930835735
@@ -22352,6 +22580,19 @@
      "instagram_shares": 40,
      "instagram_saves": 15,
      "instagram_reach": 2950
+    },
+    {
+     "age_h": 109.73,
+     "views": 4006,
+     "youtube_reactions": 9,
+     "youtube_comments": 0,
+     "youtube_views": 311,
+     "instagram_reactions": 131,
+     "instagram_comments": 0,
+     "instagram_views": 3695,
+     "instagram_shares": 40,
+     "instagram_saves": 15,
+     "instagram_reach": 2950
     }
    ],
    "views_at_48h": 3944.374787052811
@@ -22450,6 +22691,19 @@
      "instagram_shares": 21,
      "instagram_saves": 11,
      "instagram_reach": 1177
+    },
+    {
+     "age_h": 85.73,
+     "views": 1508,
+     "youtube_reactions": 2,
+     "youtube_comments": 0,
+     "youtube_views": 14,
+     "instagram_reactions": 194,
+     "instagram_comments": 3,
+     "instagram_views": 1494,
+     "instagram_shares": 21,
+     "instagram_saves": 11,
+     "instagram_reach": 1177
     }
    ],
    "views_at_48h": 1469.7131324004306
@@ -22522,6 +22776,19 @@
      "instagram_shares": 59,
      "instagram_saves": 32,
      "instagram_reach": 1543
+    },
+    {
+     "age_h": 61.73,
+     "views": 2228,
+     "youtube_reactions": 11,
+     "youtube_comments": 0,
+     "youtube_views": 210,
+     "instagram_reactions": 134,
+     "instagram_comments": 0,
+     "instagram_views": 2018,
+     "instagram_shares": 59,
+     "instagram_saves": 32,
+     "instagram_reach": 1543
     }
    ],
    "views_at_48h": 2213.542932628798
@@ -22575,6 +22842,19 @@
      "instagram_shares": 7,
      "instagram_saves": 5,
      "instagram_reach": 1341
+    },
+    {
+     "age_h": 56.73,
+     "views": 1671,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 3,
+     "instagram_reactions": 209,
+     "instagram_comments": 3,
+     "instagram_views": 1668,
+     "instagram_shares": 7,
+     "instagram_saves": 5,
+     "instagram_reach": 1341
     }
    ],
    "views_at_48h": 1670.785997357992
@@ -22608,6 +22888,19 @@
      "instagram_shares": 0,
      "instagram_saves": 0,
      "instagram_reach": 934
+    },
+    {
+     "age_h": 28.48,
+     "views": 1282,
+     "youtube_reactions": 7,
+     "youtube_comments": 0,
+     "youtube_views": 80,
+     "instagram_reactions": 53,
+     "instagram_comments": 0,
+     "instagram_views": 1202,
+     "instagram_shares": 0,
+     "instagram_saves": 0,
+     "instagram_reach": 934
     }
    ],
    "views_at_48h": null
@@ -22618,6 +22911,13 @@
    "snapshots": [
     {
      "age_h": 6.08,
+     "views": 0,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 0
+    },
+    {
+     "age_h": 13.73,
      "views": 0,
      "youtube_reactions": 0,
      "youtube_comments": 0,
@@ -22636,25 +22936,46 @@
      "youtube_reactions": 0,
      "youtube_comments": 0,
      "youtube_views": 0
+    },
+    {
+     "age_h": 8.73,
+     "views": 0,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 0
+    }
+   ],
+   "views_at_48h": null
+  },
+  "lite-20261208-1746": {
+   "topic_key": "ramayana-2-78",
+   "due_at": "2026-12-08T21:45:00+05:30",
+   "snapshots": [
+    {
+     "age_h": 4.48,
+     "views": 0,
+     "youtube_reactions": 0,
+     "youtube_comments": 0,
+     "youtube_views": 0
     }
    ],
    "views_at_48h": null
   }
  },
  "learned": {
-  "at": "2026-12-08T13:04:51+00:00",
+  "at": "2026-12-08T20:43:52+00:00",
   "scored": 56,
   "min_samples": 4,
   "lifts": {
    "ramayana": {
     "n": 47,
     "lift": 1.35,
-    "typical_views": 674
+    "typical_views": 668
    },
    "mahabharata": {
     "n": 4,
-    "lift": 1.166,
-    "typical_views": 633
+    "lift": 1.165,
+    "typical_views": 627
    },
    "gita": {
     "n": 4,
@@ -22662,6 +22983,6 @@
     "typical_views": 3
    }
   },
-  "baseline_views": 465
+  "baseline_views": 462
  }
 }
