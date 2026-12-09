@@ -11562,7 +11562,194 @@
   "ramayana-2-39": "narration rejected: lite-20261207-0023: best of 3 Gemini takes has insufficient script coverage (0% below 75%); narration rejected before render",
   "ramayana-5-55": "narration rejected: lite-20261208-0829: best of 3 Gemini takes has insufficient script coverage (0% below 75%); narration rejected before render"
  },
- "pending": null,
+ "pending": {
+  "id": "lite-20261209-0537",
+  "topic_key": "ramayana-6-66",
+  "script": {
+   "usable": true,
+   "title": "कुम्भकर्ण के सामने वानर मरे होने का ढोंग क्यों करने लगे? | रामायण",
+   "hook_text": "वानर मुर्दा क्यों बन गए?",
+   "beats": [
+    {
+     "text": "कुम्भकर्ण को देखकर वानर सेना मरे होने का ढोंग क्यों करने लगी?",
+     "evidence": "",
+     "scene": "Close-up of a terrified monkey warrior lying motionless on the dusty ground of Lanka, eyes squeezed shut pretending to be dead, while a colossal dark shadow looms over him under a blazing midday sky.",
+     "close": "",
+     "visual_query": "Kumbhakarna battle Ramayana",
+     "emphasis": "ढोंग"
+    },
+    {
+     "text": "लंका के परकोटे को लांघकर पर्वत जैसा विशाल कुम्भकर्ण बाहर निकला, तो वानर भय से कांप उठे।",
+     "evidence": "That mighty Kumbhakarna, with his colossal body resembling the peak of a mountain, having crossed the rampart, sallied forth from the city.",
+     "scene": "Wide shot of Kumbhakarna, massive as a black mountain peak, stepping over the high stone rampart of Lanka under harsh sunlight, his imposing silhouette dwarfing the city walls.",
+     "close": "Close-up of Kumbhakarna's colossal, terrifying face as his mouth opens wide in a deafening roar, dark hair blowing across the golden horizon.",
+     "visual_query": "Kumbhakarna Lanka battle",
+     "emphasis": "कुम्भकर्ण"
+    },
+    {
+     "text": "वानरों ने उस पर भारी चट्टानें बरसाईं, पर वे पत्थर उसके शरीर से टकराकर चकनाचूर हो गए।",
+     "evidence": "Many rocks, fallen on his limbs, got burst into pieces. The trees, with blossoms at their ends, were broken",
+     "scene": "Medium shot of monkeys hurling massive boulders and flowering forest trees towards Kumbhakarna, the giant towering fearlessly under the bright midday sky.",
+     "close": "Close-up of a huge boulder shattering into fragments against Kumbhakarna's iron-hard chest, dust particles floating in the air.",
+     "visual_query": "Kumbhakarna attacked monkeys",
+     "emphasis": "चकनाचूर"
+    },
+    {
+     "text": "कुम्भकर्ण दावानल बनकर आगे बढ़ा, तो वानर सेना में भारी भगदड़ मच गई और वे भागने लगे।",
+     "evidence": "Kumbhakarna too, very much enraged, crushed the ranks of monkeys though they were greatly energetic, with his extreme exertion",
+     "scene": "Wide shot of the vast battlefield of Lanka where Kumbhakarna advances resolutely, casting a long dark shadow across the golden sands.",
+     "close": "Close-up of retreating vanara feet churning the dry earth into clouds of dust as they scatter in panic.",
+     "visual_query": "Kumbhakarna trampling army",
+     "emphasis": "भगदड़"
+    },
+    {
+     "text": "भयभीत होकर कुछ वानर सागर में कूदे, कुछ गुफाओं में छिपे, और कुछ जमीन पर मुर्दा बनकर लेट गए!",
+     "evidence": "Some had recourse into the caves. Some others escaped. Some could not even stand stable on the ground. Some fell down. Some lied down, as though they were dead.",
+     "scene": "Wide shot of the landscape showing the seashore and rocky hills, with monkeys leaping into ocean waves and scrambling into dark mountain caverns.",
+     "close": "Close-up of two frightened monkeys lying completely still on the dusty ground, eyes pressed tight and holding their breath in mimicry of death.",
+     "visual_query": "Vanara army fleeing",
+     "emphasis": "मुर्दा"
+    },
+    {
+     "text": "अंगद ने भागते वीरों को ललकारा, \"हथियार छोड़कर भागे, तो तुम्हारी पत्नियां तुम पर हँसेंगी!\"",
+     "evidence": "Your wives, seeing you running away leaving your weapos aside, will mock at you. It is indeed a death",
+     "scene": "Medium shot of young prince Angada wearing shining golden armlets, standing tall and resolute amidst the fleeing chaos, raising his hand to confront the retreating vanaras with fiery determination.",
+     "close": "Close-up of Angada's stern, noble face as he shouts indignantly at his commanders, his golden armlets gleaming in the sun.",
+     "visual_query": "Angada rallying army",
+     "emphasis": "पत्नियां"
+    },
+    {
+     "text": "पर भयभीत योद्धाओं ने कहा, \"यह रुकने का समय नहीं है, हमें अपनी जान बहुत प्यारी है!\"",
+     "evidence": "It is not the proper time to stay back but it is to time to go away. Life is indeed dear to us.",
+     "scene": "Medium shot of fleeing monkey commanders pausing reluctantly, turning back with desperate, exhausted faces and hands raised defensively, refusing to return.",
+     "close": "Close-up of an elder monkey warrior's pale, anxious face, mouth open pleading that his life is too precious to lose.",
+     "visual_query": "Vanara warriors retreating",
+     "emphasis": "प्यारी"
+    },
+    {
+     "text": "तब अंगद ने ढांढस बंधाया कि राम के सामने यह राक्षस पतंगे की तरह भस्म हो जाएगा।",
+     "evidence": "Coming face to face with Rama, Kumbhakarna will not go back alive, any more than a moth meeting a blazing fire.",
+     "scene": "Medium shot of Angada speaking calmly yet forcefully, gesturing towards Rama in the distance, his eyes shining with faith and strategic brilliance.",
+     "close": "Close-up of Angada's steady, convincing eyes and firm lips as he reminds them of Rama's invincible blazing power.",
+     "visual_query": "Angada commanding monkeys",
+     "emphasis": "भस्म"
+    },
+    {
+     "text": "अंगद की प्रेरणा से मान जगाकर हनुमान और सभी यूथपति फिर से युद्धभूमि की ओर पलट पड़े।",
+     "evidence": "Having been cheered up by the intellectual Angada, all those commanders of the army-troops stood awaiting his command.",
+     "scene": "Wide shot of Hanuman, Neela, and the heroic vanara commanders halting, turning their faces back toward Kumbhakarna, lifting tree trunks with renewed courage and determination.",
+     "close": "Close-up of Hanuman's resolute face and clenched jaw as he turns back to charge into battle beside Angada.",
+     "visual_query": "Hanuman Angada battle",
+     "emphasis": "पलट"
+    },
+    {
+     "text": "जब पूरी सेना भाग रही हो, तो क्या अंगद की तरह उन्हें वापस युद्ध में लौटाना सही था?",
+     "evidence": "",
+     "scene": "Medium shot of Angada standing steadfast at the front of the reorganized monkey ranks, watching Kumbhakarna advance across the plain of Lanka under a dramatic sunlit sky.",
+     "close": "Close-up of Angada's contemplative, fearless eyes reflecting the impending clash of titans.",
+     "visual_query": "Angada Lanka war",
+     "emphasis": ""
+    }
+   ],
+   "description": "वाल्मीकि रामायण · युद्धकाण्ड · सर्ग 66\nजब कुम्भकर्ण युद्धभूमि में उतरा, तो उसके महाप्रकोप से भयभीत वानर सेना में ऐसी भगदड़ मची कि वीर योद्धा जमीन पर मुर्दा बनकर लेट गए। जानिए कैसे राजकुमार अंगद ने प्राणों की भीख मांगते वानरों का आत्मसम्मान जगाकर उन्हें वापस युद्ध के लिए खड़ा किया।",
+   "hashtags": [
+    "#ramayan",
+    "#valmikiramayan",
+    "#kumbhakarna",
+    "#angada",
+    "#moolkatha"
+   ],
+   "keywords": [
+    "Kumbhakarna",
+    "Angada",
+    "Valmiki Ramayana",
+    "Yuddha Kanda",
+    "Hanuman",
+    "Ramayana story",
+    "Mool Katha"
+   ],
+   "shloka_verse": "6-66-17",
+   "key_quote": "Some had recourse into the caves. Some others escaped. Some could not even stand stable on the ground. Some fell down. Some lied down, as though they were dead.",
+   "names": [
+    "कुम्भकर्ण",
+    "अंगद",
+    "हनुमान",
+    "राम"
+   ]
+  },
+  "review": {
+   "ok": true,
+   "issues": [],
+   "result": {
+    "items": [
+     {
+      "beat": 1,
+      "factual": false,
+      "supported": true,
+      "note": "Opening hook question."
+     },
+     {
+      "beat": 2,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 6-66-1 and 6-66-3."
+     },
+     {
+      "beat": 3,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 6-66-10 and 6-66-11."
+     },
+     {
+      "beat": 4,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 6-66-12 and 6-66-14."
+     },
+     {
+      "beat": 5,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 6-66-17."
+     },
+     {
+      "beat": 6,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 6-66-20."
+     },
+     {
+      "beat": 7,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 6-66-30."
+     },
+     {
+      "beat": 8,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 6-66-27."
+     },
+     {
+      "beat": 9,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 6-66-32 through 6-66-34."
+     },
+     {
+      "beat": 10,
+      "factual": false,
+      "supported": true,
+      "note": "Closing rhetorical question."
+     }
+    ],
+    "respectful": true,
+    "title_reveals_answer": false,
+    "summary": "All factual beats are directly supported by the passage from Yuddha Kanda Sarga 66, depicting Kumbhakarna's terrifying assault and Angada rallying the retreating monkey army."
+   }
+  },
+  "gate_attempts": 1
+ },
  "ready": null,
  "strikes": {
   "ramayana-1-67": 1,
