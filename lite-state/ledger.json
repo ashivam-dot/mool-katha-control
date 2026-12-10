@@ -11803,7 +11803,193 @@
   "ramayana-2-82": "narration rejected: lite-20261210-0414: best of 3 Gemini takes has insufficient script coverage (0% below 75%); narration rejected before render",
   "ramayana-2-73": "narration rejected: lite-20261210-0505: best of 3 Gemini takes has insufficient script coverage (0% below 75%); narration rejected before render"
  },
- "pending": null,
+ "pending": {
+  "id": "lite-20261210-0949",
+  "topic_key": "ramayana-3-63",
+  "script": {
+   "usable": true,
+   "title": "सीता वियोग में श्री राम ने खुद को पापी क्यों माना? | रामायण 😢",
+   "hook_text": "श्री राम का असीम शोक",
+   "beats": [
+    {
+     "text": "सीता खोने पर श्री राम ने खुद को पापी क्यों कहा?",
+     "evidence": "I am second to none among the blameworthy wrongdoers on this earth, thus I deem",
+     "scene": "Close-up of Rama in the forest of Panchavati, tears streaming down his face with an expression of intense grief, dramatic dark lighting, high emotional focus.",
+     "close": "",
+     "visual_query": "Rama weeping in forest",
+     "emphasis": "पापी"
+    },
+    {
+     "text": "अरण्य काण्ड में सीता के गायब होते ही श्री राम असीम शोक में डूब गए।",
+     "evidence": "That prince Rama whom agony and anguish are distressing has become anxious in his mien, and he again drifted into a dire desperation",
+     "scene": "Wide shot of Rama standing amidst tall trees in the forest of Panchavati, daylight filtering through leaves, serene yet lonely setting.",
+     "close": "Close-up of Rama looking around the empty forest glade with sorrowful eyes.",
+     "visual_query": "Rama searching forest",
+     "emphasis": "शोक"
+    },
+    {
+     "text": "वे रोते हुए लक्ष्मण से बोले, मुझसे बड़ा पापी इस धरती पर कोई नहीं है।",
+     "evidence": "I am second to none among the blameworthy wrongdoers on this earth, thus I deem",
+     "scene": "Medium shot of Rama speaking emotionally to Lakshmana who listens with deep sorrow, green forest backdrop.",
+     "close": "Close-up of Rama pressing his hand over his heart in anguish.",
+     "visual_query": "Rama talking to Lakshmana",
+     "emphasis": "पापी"
+    },
+    {
+     "text": "मैंने पूर्व जन्मों में ज़रूर घोर पाप किए थे, जिनका फल आज दुख बनकर मिला है।",
+     "evidence": "I might have definitely, habitually, and desirably committed damnable deeds in my previous births, and now the result of those impious deeds is very much ripened",
+     "scene": "Medium shot of Rama looking up at the sky with despair, Lakshmana standing beside him.",
+     "close": "Close-up of Rama tearful eyes reflecting the glowing sunlight.",
+     "visual_query": "Rama grieving forest",
+     "emphasis": "पाप"
+    },
+    {
+     "text": "राजपाठ छूटा, पिता चले गए, पर सीता के वियोग ने दुख की अग्नि को भड़का दिया।",
+     "evidence": "I am deprived of the kingdom, departed from my own people, mainly Seetha, my father departed and I am detached from my mother",
+     "scene": "Medium shot of Rama sitting mournfully on a large stone surface where Sita used to sit.",
+     "close": "Close-up of the cold vacant stone slab amidst green foliage.",
+     "visual_query": "Rama sitting on rock",
+     "emphasis": "वियोग"
+    },
+    {
+     "text": "राम याद करने लगे कि इसी शिला पर बैठकर सीता मुस्कुराते हुए बातें करती थी।",
+     "evidence": "Sitting very close to me on this stone's surface, oh, Lakshmana, she that well-mannered Seetha with bright smiles was speaking to you verbosely",
+     "scene": "Wide shot of Rama pointing towards a moss-covered stone slab under dense foliage, Lakshmana watching silently.",
+     "close": "Close-up of Lakshmana listening to Rama with a solemn, compassionate gaze.",
+     "visual_query": "Rama pointing stone",
+     "emphasis": "शिला"
+    },
+    {
+     "text": "वे सूर्य देव से रोकर पूछने लगे कि मेरी प्रिय सीता कहाँ गई, क्या वह जीवित है?",
+     "evidence": "Oh, Sun, you are the knower of performed and unperformed deeds in the world, a wittnesser of good and bad deeds in the world, tell me",
+     "scene": "Wide shot of Rama raising both hands towards the bright sun in the sky, wild forest trees surrounding him.",
+     "close": "Close-up of Rama face tilted upward toward the sun with desperate longing.",
+     "visual_query": "Rama praying to Sun",
+     "emphasis": "सूर्य"
+    },
+    {
+     "text": "लक्ष्मण ने साहस बंधाया कि वीर पुरुष हिम्मत नहीं हारते, आप धैर्य से काम लीजिए।",
+     "evidence": "Oh, noble brother, banish that anguish and brace yourself with fortitude, and let you be with spiritedness in her searching",
+     "scene": "Medium shot of Lakshmana resting his hand on Rama shoulder with a brave resolute expression.",
+     "close": "Close-up of Lakshmana resolute face and strong hand on Rama bow.",
+     "visual_query": "Lakshmana comforting Rama",
+     "emphasis": "धैर्य"
+    },
+    {
+     "text": "पर राम ने लक्ष्मण की बात पर ध्यान नहीं दिया और फिर से शोक में डूब गए।",
+     "evidence": "Rama, the enhancer of Raghu's lineage, gave no heed to it, and since he castaway his fortitude he again encountered an inexplicable anguish.",
+     "scene": "Medium shot of Rama sitting with bowed head on the rock, unaffected by comforting words.",
+     "close": "Close-up of Rama bowed head rested on his knees in deep anguish.",
+     "visual_query": "Rama bowed in grief",
+     "emphasis": "ध्यान"
+    },
+    {
+     "text": "यह प्रसंग दिखाता है कि सीता वियोग में श्री राम का हृदय पूरी तरह टूट चुका था।",
+     "evidence": "and indeed woe followed by woe are getting at me in seriation to burst my heart and mind",
+     "scene": "Wide shot of Rama and Lakshmana in the quiet forest at dusk, warm orange sun setting behind mountains.",
+     "close": "Close-up of Rama calm yet deeply sorrowful face gazing into the distance.",
+     "visual_query": "Rama Lakshmana in forest sunset",
+     "emphasis": "हृदय"
+    }
+   ],
+   "description": "वाल्मीकि रामायण के अरण्यकाण्ड में सीता के गायब होने पर श्री राम का हृदय असीम दुख से भर जाता है। वे स्वयं को पूर्व कर्मों के कारण दुखी मानते हुए विलाप करते हैं।\nवाल्मीकि रामायण · अरण्यकाण्ड · सर्ग 63",
+   "hashtags": [
+    "#ramayan",
+    "#valmikiramayan",
+    "#shriram",
+    "#moolkatha",
+    "#aranyakanda"
+   ],
+   "keywords": [
+    "Valmiki Ramayana",
+    "Aranya Kanda Sarga 63",
+    "Rama weeping for Sita",
+    "Lakshmana comforting Rama",
+    "Mool Katha",
+    "Ramayan script"
+   ],
+   "shloka_verse": "3-63-3",
+   "key_quote": "I am second to none among the blameworthy wrongdoers on this earth, thus I deem, and indeed woe followed by woe are getting at me in seriation to burst my heart and mind...",
+   "names": [
+    "राम",
+    "लक्ष्मण",
+    "सीता",
+    "सूर्य"
+   ]
+  },
+  "review": {
+   "ok": true,
+   "issues": [],
+   "result": {
+    "items": [
+     {
+      "beat": 1,
+      "factual": false,
+      "supported": true,
+      "note": "Question beat asking why Rama considered himself a sinner."
+     },
+     {
+      "beat": 2,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-63-1."
+     },
+     {
+      "beat": 3,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 3-63-2 and 3-63-3."
+     },
+     {
+      "beat": 4,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-63-4."
+     },
+     {
+      "beat": 5,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 3-63-5 and 3-63-6."
+     },
+     {
+      "beat": 6,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-63-12."
+     },
+     {
+      "beat": 7,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 3-63-16 and 3-63-17."
+     },
+     {
+      "beat": 8,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-63-19."
+     },
+     {
+      "beat": 9,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-63-20."
+     },
+     {
+      "beat": 10,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-63-3."
+     }
+    ],
+    "respectful": true,
+    "title_reveals_answer": false,
+    "summary": "All beats faithfully reflect Rama's lamentation and dialogue with Lakshmana from Aranya Kanda Sarga 63."
+   }
+  },
+  "gate_attempts": 0
+ },
  "ready": null,
  "strikes": {
   "ramayana-1-67": 1,
@@ -11935,7 +12121,8 @@
   "ramayana-3-16": 1,
   "ramayana-5-55": 1,
   "ramayana-2-82": 1,
-  "ramayana-2-73": 1
+  "ramayana-2-73": 1,
+  "ramayana-1-68": 1
  },
  "blocked_pictures": [
   "cleveland:170831",
