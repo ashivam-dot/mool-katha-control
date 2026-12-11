@@ -12028,7 +12028,8 @@
   "ramayana-5-55": "narration rejected: lite-20261208-0829: best of 3 Gemini takes has insufficient script coverage (0% below 75%); narration rejected before render",
   "ramayana-6-66": "gate failed twice",
   "ramayana-2-82": "narration rejected: lite-20261210-0414: best of 3 Gemini takes has insufficient script coverage (0% below 75%); narration rejected before render",
-  "ramayana-2-73": "narration rejected: lite-20261210-0505: best of 3 Gemini takes has insufficient script coverage (0% below 75%); narration rejected before render"
+  "ramayana-2-73": "narration rejected: lite-20261210-0505: best of 3 Gemini takes has insufficient script coverage (0% below 75%); narration rejected before render",
+  "ramayana-1-37": "https://www.valmikiramayan.net/utf8/baala/sarga37/bala_37_frame.htm: page title names no kanda and sarga ('One moment, please...')"
  },
  "pending": null,
  "ready": null,
@@ -12163,7 +12164,9 @@
   "ramayana-5-55": 1,
   "ramayana-2-82": 1,
   "ramayana-2-73": 1,
-  "ramayana-1-68": 1
+  "ramayana-1-68": 1,
+  "ramayana-1-37": 1,
+  "ramayana-5-62": 1
  },
  "blocked_pictures": [
   "cleveland:170831",
