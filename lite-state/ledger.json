@@ -12301,7 +12301,208 @@
   "ramayana-1-48": "https://www.valmikiramayan.net/utf8/baala/sarga48/bala_48_frame.htm: page title names no kanda and sarga ('One moment, please...')",
   "ramayana-2-23": "https://www.valmikiramayan.net/utf8/ayodhya/sarga23/ayodhya_23_frame.htm: page title names no kanda and sarga ('One moment, please...')"
  },
- "pending": null,
+ "pending": {
+  "id": "lite-20261212-1214",
+  "topic_key": "ramayana-3-65",
+  "script": {
+   "usable": true,
+   "title": "श्रीराम पूरी सृष्टि को क्यों भस्म करना चाहते थे? | रामायण",
+   "hook_text": "सृष्टि पर राम का क्रोध",
+   "beats": [
+    {
+     "text": "श्रीराम पूरी सृष्टि को क्यों भस्म करने चले थे?",
+     "evidence": "",
+     "scene": "Close-up of Rama, his eyes blazing with immense fury and grief, holding a strung bow, hair windswept in the dense forest of Dandakaranya, dramatic twilight lighting.",
+     "close": "",
+     "visual_query": "Rama angry bow Dandakaranya",
+     "emphasis": "सृष्टि"
+    },
+    {
+     "text": "वाल्मीकि रामायण में सीता को न पाकर राम प्रलय की अग्नि की तरह धधक उठे।",
+     "evidence": "blazing like the doomsday inferno, twinned with the notion of rendering the worlds into nonentity",
+     "scene": "Wide shot of Rama standing like an apocalyptic fire in the gloomy forest, looking up at the sky, his majestic frame trembling with sorrow, surrounded by ancient dark trees.",
+     "close": "Close-up of Rama clenching his divine bow tightly, knuckles pale, golden arrows glinting in his quiver against the dark background.",
+     "visual_query": "Rama grief forest bow",
+     "emphasis": "प्रलय"
+    },
+    {
+     "text": "वे बार-बार लंबी साँसें लेते हुए अपने चढ़े धनुष को देख रहे थे, मानो युग के अंत में रुद्र हों।",
+     "evidence": "kenning at his stringed bow, keen to blaze away entire universe, suspiring again and again, and who is alike Rudra at the end of era",
+     "scene": "Medium shot of Rama holding his strung bow at ready, chest heaving with heavy breaths, looking down at the taut bowstring with fierce determination.",
+     "close": "Close-up of Rama fiery eyes reflecting the golden sheen of the bowstring, his expression mirror-like to Rudra destroying the cosmos.",
+     "visual_query": "Rama fierce bow strung",
+     "emphasis": "रुद्र"
+    },
+    {
+     "text": "राम का ऐसा भयंकर क्रोध लक्ष्मण ने पहले कभी नहीं देखा था।",
+     "evidence": "and whose highly infuriated persona Lakshmana has not seen previously, became pale-faced and spoke to Rama with folded palms.",
+     "scene": "Medium shot of Lakshmana standing nearby, his face pale with shock and deep concern, gazing at his elder brother transformed by raw fury.",
+     "close": "Close-up of Lakshmana anxious face, eyes wide with distress and reverence, witnessing Rama uncharacteristic wrath.",
+     "visual_query": "Lakshmana looking at Rama",
+     "emphasis": "क्रोध"
+    },
+    {
+     "text": "डर से सूखते मुँह के साथ लक्ष्मण ने हाथ जोड़कर अपने बड़े भाई को रोका।",
+     "evidence": "became pale-faced and spoke to Rama with folded palms.",
+     "scene": "Wide shot showing Lakshmana stepping forward with folded palms before the raging Rama amidst the wild forest clearing under an overcast sky.",
+     "close": "Close-up of Lakshmana trembling folded hands raised in respectful plea before the blazing prince of Ayodhya.",
+     "visual_query": "Lakshmana folded hands Rama",
+     "emphasis": ""
+    },
+    {
+     "text": "लक्ष्मण ने ज़मीन की ओर इशारा किया, जहाँ टूटा हुआ रथ और बिखरे अस्त्र-शस्त्र पड़े थे।",
+     "evidence": "It is unclear as to whose combat-chariot is this, or by whom, or by what reason it is shattered with its weaponry and paraphernalia...",
+     "scene": "Medium shot of Lakshmana pointing downward toward the forest floor strewn with broken wooden chariot wheels, snapped axle, and scattered weapons under the dim forest canopy.",
+     "close": "Close-up of a shattered golden chariot wheel half-buried in dry forest leaves beside a broken bow, with sunlight glinting on the splintered wood.",
+     "visual_query": "Broken chariot forest battle",
+     "emphasis": "रथ"
+    },
+    {
+     "text": "उन्होंने कहा, यहाँ किसी विशाल सेना के नहीं, बल्कि केवल एक योद्धा के लड़ने के निशान हैं।",
+     "evidence": "This is just a solo-combatant's combat but not among duo... I indeed observe that no huge army is eventuated here",
+     "scene": "Medium shot of Lakshmana inspecting the deep chariot wheel ruts and heavy beast footprints on the woodland ground, looking up thoughtfully at Rama.",
+     "close": "Close-up of Lakshmana earnest face speaking urgently to soothe Rama terrifying resolve.",
+     "visual_query": "Lakshmana speaking to Rama",
+     "emphasis": "निशान"
+    },
+    {
+     "text": "केवल एक अपराधी के दोष के लिए आप तीनों लोकों को नष्ट नहीं कर सकते!",
+     "evidence": "It will be unapt of you to vandalise worlds for a single-soul's felony.",
+     "scene": "Medium shot of Lakshmana standing firmly before Rama, speaking truth to his elder brother with humble yet resolute posture.",
+     "close": "Close-up of Rama stern face softening slightly as Lakshmana wise, courageous words strike his conscience.",
+     "visual_query": "Rama listening to Lakshmana",
+     "emphasis": "अपराधी"
+    },
+    {
+     "text": "शांत राजा वही होता है जो उचित दंड दे; पहले हमें वन, पर्वत और गुफाओं में सीता को ढूँढना होगा।",
+     "evidence": "good-hearted, good-natured kings are they who impose tenable punishment... Let us search the oceans, rivers and forests, and even divers dreadful caves",
+     "scene": "Wide shot of the vast wilderness, dense green mountains and shadowy caves beyond, where Rama and Lakshmana stand together contemplating the search.",
+     "close": "Close-up of Lakshmana hand gently touching Rama shoulder in profound fraternal devotion and calm guidance.",
+     "visual_query": "Rama Lakshmana forest search",
+     "emphasis": "दंड"
+    },
+    {
+     "text": "यदि विनम्रता और शांति से देवी सीता न मिलें, तब आप अपने बाणों से प्रलय लाएँ।",
+     "evidence": "If, oh, king, you with your traits of sincerity, solidarity, simplicity, and scrupulosity are not going to get back Seetha, then you may you may put whole of the universe to turmoil",
+     "scene": "Medium shot of Rama slowly lowering his strung bow, taking a measured breath as the blinding fury gives way to steady resolve.",
+     "close": "Close-up of Rama bow tip gently touching the forest grass, his magnificent face calm again in righteous determination.",
+     "visual_query": "Rama lowering bow peaceful",
+     "emphasis": "प्रलय"
+    },
+    {
+     "text": "क्या ऐसे विकट संकट में राम को यह मर्यादा याद दिलाकर लक्ष्मण ने सही किया?",
+     "evidence": "",
+     "scene": "Wide shot of Rama and Lakshmana standing together as brothers in the quiet forest, soft light breaking through the dense canopy above.",
+     "close": "Close-up of Rama looking affectionately at Lakshmana with newfound calm and quiet strength.",
+     "visual_query": "Rama and Lakshmana forest",
+     "emphasis": ""
+    }
+   ],
+   "description": "वाल्मीकि रामायण के अरण्यकाण्ड में सीता हरण के बाद श्रीराम का ऐसा प्रलयंकारी क्रोध जागा कि वे पूरी सृष्टि को नष्ट करने को तैयार हो गए। तब लक्ष्मण ने किस तरह हाथ जोड़कर उन्हें रोका और एक पापी के लिए समस्त लोकों को दंड न देने की सीख दी, जानिए इस प्रसंग में।",
+   "hashtags": [
+    "#valmikiramayan",
+    "#shriram",
+    "#lakshman",
+    "#ramayan",
+    "#moolkatha"
+   ],
+   "keywords": [
+    "Valmiki Ramayana",
+    "Rama anger",
+    "Lakshmana",
+    "Sita haran",
+    "Aranya Kanda",
+    "Rudra Rama",
+    "Mool Katha"
+   ],
+   "shloka_verse": "3-65-6",
+   "key_quote": "It will be unapt of you to vandalise worlds for a single-soul's felony.",
+   "names": [
+    "श्रीराम",
+    "सीता",
+    "लक्ष्मण",
+    "रुद्र"
+   ]
+  },
+  "review": {
+   "ok": true,
+   "issues": [],
+   "result": {
+    "items": [
+     {
+      "beat": 1,
+      "factual": false,
+      "supported": true,
+      "note": "Rhetorical question introducing the narrative."
+     },
+     {
+      "beat": 2,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-65-1 describing Rama blazing like the doomsday inferno over Sita's abduction."
+     },
+     {
+      "beat": 3,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 3-65-1 and 3-65-2."
+     },
+     {
+      "beat": 4,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-65-3 mentioning Lakshmana had never seen Rama so enraged before."
+     },
+     {
+      "beat": 5,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-65-3."
+     },
+     {
+      "beat": 6,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-65-6."
+     },
+     {
+      "beat": 7,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-65-8."
+     },
+     {
+      "beat": 8,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 3-65-6 and 3-65-9."
+     },
+     {
+      "beat": 9,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verses 3-65-9 and 3-65-13."
+     },
+     {
+      "beat": 10,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by verse 3-65-16."
+     },
+     {
+      "beat": 11,
+      "factual": false,
+      "supported": true,
+      "note": "Concluding question to the audience."
+     }
+    ],
+    "respectful": true,
+    "title_reveals_answer": false,
+    "summary": "All factual statements in the script accurately reflect Lakshmana's counsel to Rama from Valmiki Ramayana Aranya Kanda Sarga 65."
+   }
+  },
+  "gate_attempts": 0
+ },
  "ready": null,
  "strikes": {
   "ramayana-1-67": 1,
@@ -12440,7 +12641,8 @@
   "ramayana-1-48": 1,
   "ramayana-2-23": 1,
   "ramayana-5-64": 1,
-  "ramayana-5-41": 1
+  "ramayana-5-41": 1,
+  "ramayana-2-80": 1
  },
  "blocked_pictures": [
   "cleveland:170831",
