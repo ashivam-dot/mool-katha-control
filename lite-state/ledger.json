@@ -13226,9 +13226,219 @@
   "ramayana-1-48": "https://www.valmikiramayan.net/utf8/baala/sarga48/bala_48_frame.htm: page title names no kanda and sarga ('One moment, please...')",
   "ramayana-2-23": "https://www.valmikiramayan.net/utf8/ayodhya/sarga23/ayodhya_23_frame.htm: page title names no kanda and sarga ('One moment, please...')",
   "ramayana-4-59": "https://www.valmikiramayan.net/utf8/kish/sarga59/kishkindha_59_frame.htm: page title names no kanda and sarga ('One moment, please...')",
-  "ramayana-3-59": "https://www.valmikiramayan.net/utf8/aranya/sarga59/aranya_59_frame.htm: page title names no kanda and sarga ('One moment, please...')"
+  "ramayana-3-59": "https://www.valmikiramayan.net/utf8/aranya/sarga59/aranya_59_frame.htm: page title names no kanda and sarga ('One moment, please...')",
+  "ramayana-6-19": "https://www.valmikiramayan.net/utf8/yuddha/sarga19/yuddha_19_frame.htm: page title names no kanda and sarga ('One moment, please...')"
  },
- "pending": null,
+ "pending": {
+  "id": "lite-20261214-0957",
+  "topic_key": "ramayana-4-41",
+  "script": {
+   "usable": true,
+   "title": "सुग्रीव ने वानरों को यमराज की सीमा पर क्यों रोका? | रामायण",
+   "hook_text": "यमराज के नगर की सीमा!",
+   "beats": [
+    {
+     "text": "सुग्रीव ने वानरों को यमराज के नगर से पहले क्यों रोका?",
+     "evidence": "",
+     "scene": "Close-up of Sugriva's intense, commanding face as he addresses the vanara warriors, his eyes wide with serious warning against a backdrop of distant Kishkindha rocks under afternoon sunlight.",
+     "close": "",
+     "visual_query": "Sugriva Kishkindha",
+     "emphasis": "यमराज"
+    },
+    {
+     "text": "किष्किन्धा में सुग्रीव ने अंगद और हनुमान को दक्षिण दिशा में सीता की खोज के लिए चुना।",
+     "evidence": "Sugreeva made the formidably mighty Angada as the chief of those valiant monkeys forming search party and ordered southern direction for them.",
+     "scene": "Medium shot of Sugriva standing tall, pointing toward the southern horizon before young Angada and Hanuman, who listen with solemn devotion in the rocky court of Kishkindha.",
+     "close": "Close-up of Hanuman's resolute, attentive face with palms folded in reverence.",
+     "visual_query": "Hanuman Angada Sugriva",
+     "emphasis": "दक्षिण"
+    },
+    {
+     "text": "उन्होंने विंध्य पर्वत, नर्मदा और गोदावरी नदियों से लेकर दक्षिण के दुर्गम रास्तों का नक्शा समझाया।",
+     "evidence": "The king of monkeys Sugreeva gave a picture about some of the highly impassable countries available in southern quarter that need an introduction",
+     "scene": "Wide shot of Sugriva unfurling his arms toward the rugged landscape beyond Kishkindha, describing distant rivers and mountain ranges to the gathered vanara host.",
+     "close": "Close-up of Sugriva's hand gesturing firmly outward toward the southern mountain ranges.",
+     "visual_query": "Sugriva commanding vanaras",
+     "emphasis": "नक्शा"
+    },
+    {
+     "text": "सुग्रीव ने आगाह किया कि समुद्र के बीच अंगारक राक्षसी परछाई पकड़कर जीवों को निगल जाती है।",
+     "evidence": "a well-known demoness named Angaaraka is there in the midst of southern ocean who eats prey by grabbing its shadow when flying overhead.",
+     "scene": "Wide shot of a turbulent, foaming southern ocean beneath dark clouds, where the shadowy silhouette of the demoness Angaraka lurks beneath the crashing waves.",
+     "close": "Close-up of Angaraka's menacing, shadowy talons stretching upward from the frothing sea to grasp a flying shadow.",
+     "visual_query": "sea demoness ocean",
+     "emphasis": "परछाई"
+    },
+    {
+     "text": "सौ योजन चौड़े द्वीप पर रावण का वास है, जहाँ जानकी को खोजना था।",
+     "evidence": "There is a dazzling island on the other side of the shore of Mt. Mahendra, which is breadthwise a hundred yojana-s... dwelling place of the king of demons Ravana",
+     "scene": "Wide shot of the glittering southern ocean where the vast island of Lanka shines across a hundred yojanas under a midday sky.",
+     "close": "Close-up of Angada's determined eyes gazing across the imaginary expanse of the vast southern sea.",
+     "visual_query": "Lanka island ocean",
+     "emphasis": "रावण"
+    },
+    {
+     "text": "आगे वासुकि नाग की भोगवती पुरी और आग जैसे दमकते चंदन वाला ऋषभ पर्वत आता है।",
+     "evidence": "There is a city named Bhogavati which is an abode of the snakes... Whereon the sandalwood trees... will be in the glow of Fire are produced, that mountain is this Rishabha.",
+     "scene": "Wide shot of the golden Rishabha mountain rising majestically like a bull, its slopes covered with radiant, glowing sandalwood groves near the serpent city Bhogavati.",
+     "close": "Close-up of the luminous, fire-glowing sandalwood branches glistening with vibrant colours on the mountainside.",
+     "visual_query": "sacred mountain glowing",
+     "emphasis": "ऋषभ"
+    },
+    {
+     "text": "सुग्रीव ने चेताया कि उस चंदन को भूलकर भी मत छूना, पाँच गंधर्व उसकी रक्षा करते हैं।",
+     "evidence": "never touch those sandalwood trees when you see them, as a genre of Gandharva-s called Rohita will be protecting that dangerous woodland... Five gandharva kings",
+     "scene": "Medium shot of five radiant Gandharva guardians glowing like the sun, standing watchful guard with celestial weapons over the sacred sandalwood forest.",
+     "close": "Close-up of Sugriva raising an urgent warning finger as he forbids touching the sacred groves.",
+     "visual_query": "gandharvas guardians forest",
+     "emphasis": "चेताया"
+    },
+    {
+     "text": "और ऋषभ पर्वत के पार पृथ्वी का अंतिम छोर आता है, जहाँ घोर अंधकार छाया है।",
+     "evidence": "From Mt. Rishabha to the terminus of the earth the invulnerable beings who won heavens will be staying. After that, farther from earth there is the most dreadful world of manes",
+     "scene": "Wide shot of the rugged terminus of the earth where mountain peaks give way to an ominous, pitch-black void of perpetual gloom.",
+     "close": "Close-up of the stark boundary where earth ends and dense, impenetrable black mist begins to swirl.",
+     "visual_query": "edge of earth darkness",
+     "emphasis": "अंधकार"
+    },
+    {
+     "text": "सुग्रीव ने कहा कि वहाँ यमराज की राजधानी है, उस अंधकार में कोई जीवित प्राणी कदम नहीं रख सकता।",
+     "evidence": "capital city of Yama, the Terminator. After that there is no entry into the abode of Yama for the mortals.",
+     "scene": "Wide shot of the ominous capital city of Yama shrouded in deep black darkness beyond the border of the mortal realm, impenetrable and frightening.",
+     "close": "Close-up of Sugriva speaking with grave solemnity, his gaze fixed sternly on his listeners.",
+     "visual_query": "Yama realm darkness",
+     "emphasis": "राजधानी"
+    },
+    {
+     "text": "उन्होंने एक महीने की अवधि दी—जो सीता का पता लाएगा, वह मेरे बराबर वैभव पाएगा।",
+     "evidence": "He who returns before a month and informs that 'Seetha is seen,' he enjoys a comfortable living on a par with me in high-living and luxuries.",
+     "scene": "Medium shot of Sugriva offering an earnest vow to Angada and Hanuman, his hand raised to seal the promise of equal royal wealth before the assembly.",
+     "close": "Close-up of Sugriva clasping Angada's forearm warmly with deep royal pride and urgency.",
+     "visual_query": "Sugriva Angada promise",
+     "emphasis": "वैभव"
+    },
+    {
+     "text": "यह प्रसंग दिखाता है कि सुग्रीव केवल वानरराज नहीं, बल्कि पूरी पृथ्वी की सीमाओं के गहरे ज्ञाता थे।",
+     "evidence": "Sugreeva, the well-informed and brave lord of monkey troops... gave a picture about some of the highly impassable countries available in southern quarter",
+     "scene": "Wide shot of Angada, Hanuman, and the vanara legion bowing deeply to King Sugriva before setting off toward the southern wilderness under the sunlit Kishkindha sky.",
+     "close": "Close-up of Sugriva watching them depart with wise, regal eyes filled with hope.",
+     "visual_query": "vanaras depart Kishkindha",
+     "emphasis": "सीमाओं"
+    }
+   ],
+   "description": "वाल्मीकि रामायण के किष्किन्धाकाण्ड में जब सुग्रीव ने अंगद और हनुमान को दक्षिण भेजा, तो उन्होंने पूरे भूगोल का अद्भुत विवरण दिया। उन्होंने वानरों को पृथ्वी के अंतिम छोर पर स्थित यमराज की राजधानी के आगे जाने से क्यों रोका? जानिए इस प्रसंग का रहस्य।",
+   "hashtags": [
+    "#valmikiramayan",
+    "#ramayan",
+    "#sugriv",
+    "#kishkindha"
+   ],
+   "keywords": [
+    "Valmiki Ramayana",
+    "Sugriva",
+    "Kishkindha Kanda",
+    "Hanuman",
+    "Angada",
+    "Yama",
+    "सुग्रीव"
+   ],
+   "shloka_verse": "4-41-45",
+   "key_quote": "You can go or search only up to this point, oh, the best braving vanara-s, as that world of manes will be encompassed with an alarming darkness, and it is the capital city of Yama",
+   "names": [
+    "सुग्रीव",
+    "अंगद",
+    "हनुमान",
+    "विंध्य",
+    "नर्मदा",
+    "गोदावरी",
+    "अंगारक",
+    "रावण",
+    "वासुकि",
+    "भोगवती",
+    "ऋषभ",
+    "यमराज",
+    "किष्किन्धा"
+   ]
+  },
+  "review": {
+   "ok": true,
+   "issues": [],
+   "result": {
+    "items": [
+     {
+      "beat": 1,
+      "factual": false,
+      "supported": true,
+      "note": "Opening hook question; not a factual claim."
+     },
+     {
+      "beat": 2,
+      "factual": true,
+      "supported": true,
+      "note": "Supported; Sugreeva dispatched Angada, Hanuma, and others southward to search for Sita."
+     },
+     {
+      "beat": 3,
+      "factual": true,
+      "supported": true,
+      "note": "Supported; Sugreeva described Vindhya mountains, Narmada, Godavari, and southern territories."
+     },
+     {
+      "beat": 4,
+      "factual": true,
+      "supported": true,
+      "note": "Supported; verse 4-41-26 mentions the demoness Angaraka who grabs shadows."
+     },
+     {
+      "beat": 5,
+      "factual": true,
+      "supported": true,
+      "note": "Supported; verse 4-41-23 to 25 mentions the 100-yojana island where Ravana resides."
+     },
+     {
+      "beat": 6,
+      "factual": true,
+      "supported": true,
+      "note": "Supported; verses 4-41-36 to 40 describe Bhogavati of Vasuki and Mt. Rishabha with fire-glowing sandalwood."
+     },
+     {
+      "beat": 7,
+      "factual": true,
+      "supported": true,
+      "note": "Supported; verses 4-41-41 to 42 warn never to touch the sandalwood protected by five Gandharva kings."
+     },
+     {
+      "beat": 8,
+      "factual": true,
+      "supported": true,
+      "note": "Supported; verses 4-41-44 to 45 describe the terminus of the earth covered in alarming darkness."
+     },
+     {
+      "beat": 9,
+      "factual": true,
+      "supported": true,
+      "note": "Supported; verse 4-41-45 notes Yama's capital city where mortals cannot proceed further."
+     },
+     {
+      "beat": 10,
+      "factual": true,
+      "supported": true,
+      "note": "Supported; verse 4-41-47 mentions the one-month deadline and reward equal to Sugreeva's luxuries."
+     },
+     {
+      "beat": 11,
+      "factual": true,
+      "supported": true,
+      "note": "Supported; verse 4-41-5 notes Sugreeva as 'visheshavit' (well-informed expert of geographical regions)."
+     }
+    ],
+    "respectful": true,
+    "title_reveals_answer": false,
+    "summary": "All beats are fully supported by Sarga 41 of Kishkindha Kanda, depicting Sugreeva's detailed briefing to the southern search party."
+   }
+  },
+  "gate_attempts": 0
+ },
  "ready": null,
  "strikes": {
   "ramayana-1-67": 1,
@@ -13370,7 +13580,8 @@
   "ramayana-5-41": 1,
   "ramayana-2-80": 1,
   "ramayana-4-59": 1,
-  "ramayana-3-59": 1
+  "ramayana-3-59": 1,
+  "ramayana-6-19": 1
  },
  "blocked_pictures": [
   "cleveland:170831",
