@@ -13454,9 +13454,212 @@
   "ramayana-2-23": "https://www.valmikiramayan.net/utf8/ayodhya/sarga23/ayodhya_23_frame.htm: page title names no kanda and sarga ('One moment, please...')",
   "ramayana-4-59": "https://www.valmikiramayan.net/utf8/kish/sarga59/kishkindha_59_frame.htm: page title names no kanda and sarga ('One moment, please...')",
   "ramayana-3-59": "https://www.valmikiramayan.net/utf8/aranya/sarga59/aranya_59_frame.htm: page title names no kanda and sarga ('One moment, please...')",
-  "ramayana-6-19": "https://www.valmikiramayan.net/utf8/yuddha/sarga19/yuddha_19_frame.htm: page title names no kanda and sarga ('One moment, please...')"
+  "ramayana-6-19": "https://www.valmikiramayan.net/utf8/yuddha/sarga19/yuddha_19_frame.htm: page title names no kanda and sarga ('One moment, please...')",
+  "ramayana-6-97": "https://www.valmikiramayan.net/utf8/yuddha/sarga97/yuddha_97_frame.htm: page title names no kanda and sarga ('One moment, please...')"
  },
- "pending": null,
+ "pending": {
+  "id": "lite-20261215-1348",
+  "topic_key": "ramayana-1-18",
+  "script": {
+   "usable": true,
+   "title": "श्रीराम लक्ष्मण के बिना भोजन क्यों नहीं करते थे? | रामायण",
+   "hook_text": "लक्ष्मण के बिना अधूरा भोजन!",
+   "beats": [
+    {
+     "text": "श्रीराम लक्ष्मण के बिना भोजन क्यों नहीं करते थे?",
+     "evidence": "",
+     "scene": "A close-up painting of the young child Rama, radiant with lotus-red eyes and soft roseate lips, looking with a solemn and gentle expression inside the sunlit marble palace of Ayodhya, soft morning light illuminating his serene countenance.",
+     "close": "",
+     "visual_query": "child Rama portrait painting",
+     "emphasis": "भोजन"
+    },
+    {
+     "text": "अयोध्या के भव्य राजमहल में राजा दशरथ के चारों तेजस्वी बालक बड़े हो रहे थे।",
+     "evidence": "King Dasharatha is highly gladdened with four of his highly fortunate sons like the Forefather Brahma with gods in heaven.",
+     "scene": "A wide painting of the Ayodhya palace courtyard where King Dasharatha sits smiling contentedly on an ornate throne, watching four young princes Rama, Bharata, Lakshmana, and Shatrughna playing joyfully under golden daylight.",
+     "close": "A medium shot focusing on King Dasharatha's weathered, affectionate face as his eyes beam with immense paternal pride and contentment.",
+     "visual_query": "Dasharatha Ayodhya palace princes",
+     "emphasis": "तेजस्वी"
+    },
+    {
+     "text": "महर्षि वाल्मीकि बताते हैं, बचपन से ही लक्ष्मण श्रीराम के सबसे लाड़ले और समर्पित थे।",
+     "evidence": "Right from childhood Lakshmana, the enhancer of prosperity, is always amiable towards his world-charming elder brother Rama.",
+     "scene": "A medium painting inside the palace chamber showing child Lakshmana walking eagerly beside child Rama, holding his elder brother's hand with immense devotion and gentle joy, soft afternoon light glowing around them.",
+     "close": "A close-up of child Lakshmana's bright, loyal eyes looking up at Rama with total adoration and selfless warmth.",
+     "visual_query": "child Rama Lakshmana painting",
+     "emphasis": "बचपन"
+    },
+    {
+     "text": "लक्ष्मण ने अपनी पूरी काया और सेवा अपने ज्येष्ठ भ्राता को सौंप दी थी।",
+     "evidence": "Lakshmana who is endowed with the wealth of dedication dedicated himself to Rama with bodily service",
+     "scene": "A medium painting showing young Lakshmana respectfully attending on Rama in a royal chamber, carrying Rama's upper cloth with deep humility and reverence, warm lamp light glowing in the chamber.",
+     "close": "A close-up of young Lakshmana's tender hands carefully arranging the fold of Rama's garment with sincere dedication.",
+     "visual_query": "Lakshmana serving Rama painting",
+     "emphasis": "काया"
+    },
+    {
+     "text": "वे श्रीराम के लिए केवल अनुज नहीं, मानो उनके देह के बाहरी प्राण बन चुके थे।",
+     "evidence": "and while performing all agreeable deeds in respect of Rama, he behaved like Rama's alter ego.",
+     "scene": "A medium shot of young Rama and Lakshmana standing shoulder to shoulder on the palace terrace at sunset, their silhouettes echoing each other in perfect harmony and stillness.",
+     "close": "A close-up of Rama's calm, majestic profile turning affectionately toward Lakshmana, his eyes glowing with boundless brotherly affection.",
+     "visual_query": "Rama Lakshmana Ayodhya terrace",
+     "emphasis": "बाहरी"
+    },
+    {
+     "text": "महल के रसोइये श्रीराम के लिए कितना भी स्वादिष्ट अन्न क्यों न परोस लाते...",
+     "evidence": "and he would not eat food brought for him, however delicious it may be, without Lakshmana.",
+     "scene": "A medium interior painting of a golden dining hall where attendants place silver platters heaped with exquisite delicacies and sweets before Rama's seat, royal tapestries hanging in evening lamplight.",
+     "close": "A close-up of a richly decorated platter of fragrant rice, fruits, and royal delicacies glistening under the palace torchlight.",
+     "visual_query": "royal feast plate ancient India",
+     "emphasis": "स्वादिष्ट"
+    },
+    {
+     "text": "जब तक लक्ष्मण सामने न बैठें, श्रीराम उस भोजन का एक कौर भी नहीं छूते थे।",
+     "evidence": "and he would not eat food brought for him, however delicious it may be, without Lakshmana.",
+     "scene": "A medium painting showing child Rama seated before the royal thali, his hands folded quietly in his lap with an unwavering calm face, looking toward the door waiting for Lakshmana.",
+     "close": "A close-up of Rama's hand resting beside the untouched golden plate, refusing to take a single morsel until Lakshmana arrives.",
+     "visual_query": "child Rama refusing food",
+     "emphasis": "कौर"
+    },
+    {
+     "text": "और केवल भोजन ही नहीं, लक्ष्मण के साथ के बिना पुरुषोत्तम राम को नींद तक नहीं आती थी!",
+     "evidence": "That best one among the men Rama does not get his sleep without Lakshmana",
+     "scene": "A wide painting of Rama's royal bedchamber at night, where young Rama lies awake upon a cushioned bed in dim moonlight, while Lakshmana rests quietly nearby, completing the peaceful sanctuary.",
+     "close": "A close-up of young Rama's eyes slowly closing in tranquil sleep only as he senses Lakshmana seated faithfully beside his couch.",
+     "visual_query": "Rama sleeping Lakshmana palace",
+     "emphasis": "नींद"
+    },
+    {
+     "text": "जब भी श्रीराम घोड़े पर चढ़कर वन में निकलते, लक्ष्मण हाथ में धनुष लिए पीछे दौड़ पड़ते थे।",
+     "evidence": "Whenever Raghava mounts a horse and goes on a hunting game Lakshmana rushes after him wielding his bow as a squire.",
+     "scene": "A wide landscape painting of young Rama galloping upon a spirited royal steed on the outskirts of Ayodhya, while Lakshmana swiftly follows on foot holding a strung bow, morning sunlight filtering through forest trees.",
+     "close": "A close-up of young Lakshmana's determined face and firm grip on his bow as he eagerly matches his brother's pace.",
+     "visual_query": "prince hunting horse bow painting",
+     "emphasis": "धनुष"
+    },
+    {
+     "text": "चारों भाई वेदों और धनुर्विद्या में पारंगत हुए, लेकिन इन दोनों का यह बाल-प्रेम सबसे निराला था।",
+     "evidence": "Even those tigerly-men, namely the princes, are engrossed in the studies of Veda-s... and they are also the experts in art of archery.",
+     "scene": "A wide painting of the four young princes practicing archery in the palace grounds under the supervision of royal elders, arrows glinting in the bright afternoon sun.",
+     "close": "A close-up of Rama and Lakshmana standing side by side, holding their bows in unison, their faces glowing with mutual trust and valor.",
+     "visual_query": "four princes archery Ayodhya",
+     "emphasis": "बाल-प्रेम"
+    },
+    {
+     "text": "सोचिए, उस बचपन में ऐसा क्या बंधन था कि श्रीराम लक्ष्मण के बिना भोजन कभी नहीं करते थे?",
+     "evidence": "",
+     "scene": "A wide painting of the Ayodhya palace pavilion under a starlit twilight sky, young Rama and Lakshmana sitting peacefully together on a marble bench, enveloped in timeless brotherly devotion.",
+     "close": "A close-up of young Rama's gentle face looking toward the viewer with profound serenity, inviting contemplation of this supreme bond.",
+     "visual_query": "young Rama Lakshmana bond",
+     "emphasis": "बंधन"
+    }
+   ],
+   "description": "वाल्मीकि रामायण के बालकाण्ड के सर्ग 18 में श्रीराम और उनके भाइयों के बाल्यकाल का अद्भुत वर्णन मिलता है। महर्षि वाल्मीकि बताते हैं कि श्रीराम और लक्ष्मण का आपसी प्रेम इतना प्रगाढ़ था कि श्रीराम लक्ष्मण के बिना भोजन तक नहीं करते थे। जानिए मूल रामायण का यह अनूठा सत्य।",
+   "hashtags": [
+    "#ramayan",
+    "#valmikiramayan",
+    "#moolkatha",
+    "#shriram",
+    "#lakshman"
+   ],
+   "keywords": [
+    "Valmiki Ramayana",
+    "Balakanda Sarga 18",
+    "Rama Lakshmana childhood",
+    "Mool Katha",
+    "Shri Ram Lakshman bond",
+    "Ayodhya",
+    "वाल्मीकि रामायण"
+   ],
+   "shloka_verse": "1-18-30",
+   "key_quote": "That best one among the men Rama does not get his sleep without Lakshmana and he would not eat food brought for him, however delicious it may be, without Lakshmana.",
+   "names": [
+    "श्रीराम",
+    "लक्ष्मण",
+    "दशरथ",
+    "वाल्मीकि",
+    "अयोध्या"
+   ]
+  },
+  "review": {
+   "ok": true,
+   "issues": [],
+   "result": {
+    "items": [
+     {
+      "beat": 1,
+      "factual": false,
+      "supported": true,
+      "note": "Opening question."
+     },
+     {
+      "beat": 2,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by 1-18-16 and 1-18-33."
+     },
+     {
+      "beat": 3,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by 1-18-28."
+     },
+     {
+      "beat": 4,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by 1-18-29."
+     },
+     {
+      "beat": 5,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by 1-18-29 (bahih-prana / alter ego)."
+     },
+     {
+      "beat": 6,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by 1-18-30."
+     },
+     {
+      "beat": 7,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by 1-18-30."
+     },
+     {
+      "beat": 8,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by 1-18-30."
+     },
+     {
+      "beat": 9,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by 1-18-31."
+     },
+     {
+      "beat": 10,
+      "factual": true,
+      "supported": true,
+      "note": "Supported by 1-18-25 and 1-18-36."
+     },
+     {
+      "beat": 11,
+      "factual": false,
+      "supported": true,
+      "note": "Closing reflective question."
+     }
+    ],
+    "respectful": true,
+    "title_reveals_answer": false,
+    "summary": "The script faithfully narrates the childhood bond of Rama and Lakshmana from Balakanda Sarga 18, accurately reflecting the passage details regarding food, sleep, and hunting."
+   }
+  },
+  "gate_attempts": 0
+ },
  "ready": null,
  "strikes": {
   "ramayana-1-67": 1,
@@ -13599,7 +13802,8 @@
   "ramayana-2-80": 1,
   "ramayana-4-59": 1,
   "ramayana-3-59": 1,
-  "ramayana-6-19": 1
+  "ramayana-6-19": 1,
+  "ramayana-6-97": 1
  },
  "blocked_pictures": [
   "cleveland:170831",
