@@ -16700,7 +16700,8 @@
   "ramayana-5-26": "https://www.valmikiramayan.net/utf8/sundara/sarga26/sundara_26_frame.htm: page title names no kanda and sarga ('One moment, please...')",
   "ramayana-3-32": "narration rejected: lite-20261226-1322: best of 3 Gemini takes has insufficient script coverage (71% below 75%); narration rejected before render",
   "ramayana-5-32": "gate failed twice",
-  "ramayana-2-69": "https://www.valmikiramayan.net/utf8/ayodhya/sarga69/ayodhya_69_frame.htm: page title names no kanda and sarga ('One moment, please...')"
+  "ramayana-2-69": "https://www.valmikiramayan.net/utf8/ayodhya/sarga69/ayodhya_69_frame.htm: page title names no kanda and sarga ('One moment, please...')",
+  "ramayana-6-113": "https://www.valmikiramayan.net/utf8/yuddha/sarga113/yuddha_113_frame.htm: page title names no kanda and sarga ('One moment, please...')"
  },
  "pending": null,
  "ready": null,
@@ -16872,7 +16873,9 @@
   "ramayana-5-59": 1,
   "ramayana-5-26": 1,
   "ramayana-3-32": 1,
-  "ramayana-2-69": 1
+  "ramayana-2-69": 1,
+  "ramayana-1-55": 1,
+  "ramayana-6-113": 1
  },
  "blocked_pictures": [
   "cleveland:170831",
