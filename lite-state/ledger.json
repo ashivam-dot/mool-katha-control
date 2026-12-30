@@ -16889,7 +16889,8 @@
     "summary": "The short accurately presents Malyavan's advice to Ravana and the list of ill omens described in Sarga 35 of Yuddha Kanda, with all beats faithful to the text."
    }
   },
-  "gate_attempts": 0
+  "gate_attempts": 1,
+  "ai_art_note": "LookupError: only 14 of 19 AI pictures passed (need 11 and the hook's)"
  },
  "ready": null,
  "strikes": {
